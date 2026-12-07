@@ -1,0 +1,9 @@
+Ce patch exige qu'une nouvelle entrée de menu soit ajoutée au fichier \data\Menu\menu.txt :
+
+826=Unknown
+827=Warship
+828=Merchant
+829=Submarine
+898=Environmental
+
+Si vous utilisez mon mod UIs v7.5.0 ou ultérieur, cette entrée a déjà été ajoutée pour vous

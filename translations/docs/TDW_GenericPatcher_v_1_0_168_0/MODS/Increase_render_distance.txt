@@ -1,0 +1,12 @@
+Comment augmenter la distance d'affichage :
+
+Trouvez ceci dans le fichier \Patches\SH5\TDW_SH5_Patches.S5P (vous pouvez l'ouvrir avec le Bloc-notes) :
+
+; +0x2B0 = Max distance from player's unit addition (DWORD) - Default value is 40000.0 (00401C47)
+; this is added to the current max distance value of 40000.0
+; this adjusted value determines when units are rendered in game and become 3D units instead of 2D units
+Code14=0x2B0,00401C47
+
+Réglez la valeur après 0x2B0, sur la distance d'affichage supplémentaire que vous voulez.
+
+REMARQUE : la valeur doit être positive ! Si vous essayez d'utiliser un nombre négatif, le jeu l'ignorera.

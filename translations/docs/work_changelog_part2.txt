@@ -1,0 +1,228 @@
+v2.2.9
+- Chapitre de campagne Western Approaches : la flottille est renommée 7e flottille, plus fidèle à l'histoire.
+- Réglages d'origine OFEV : le filtre de portée des rapports de contact utiles du journal du commandant (Captains Log) passe à 800 km (auparavant 400 km), délai de mise à jour du suivi de contact à l'hydrophone : 3 minutes, plus quelques autres petits ajustements. (lancez le fichier batch du dossier TWoS Documentation pour activer les changements)
+- Description de l'infobulle de la fonction "Range filter for useful contact report" retouchée, ce qui devrait la rendre plus compréhensible pour les joueurs moins perspicaces.
+- Légère augmentation de la probabilité d'une attaque aérienne ennemie lorsque vous êtes détecté et/ou lorsque vous envoyez des messages radio.
+- Pavillons de guerre et de marine marchande sud-africains historiquement exacts ; le tableau des pavillons a aussi été mis à jour.
+- Suppression de l'étiquette "unknown contact" (contact inconnu) lorsqu'un contact sonore se trouve hors des paramètres de détection de l'hydrophone et ne peut pas être détecté par votre opérateur sonar IA. Le joueur peut toutefois encore entendre le contact, à cause d'une limitation du moteur, mais vous ne pourrez pas le suivre avec les commandes d'interface de l'hydrophone appropriées.
+- Corrigé un bug qui faisait apparaître certains navires de guerre et destroyers (non endommagés) à l'immersion "deck awash" (pont à fleur d'eau) dans la campagne.
+- Corrigé un bug qui faisait prendre feu et couler spontanément les navires-hôpitaux dans les ports français.
+- Corrigé une faute de frappe dans les instructions en jeu de l'Enigma M4.
+- Apparence des pavillons des U-boote modifiée pour que le pavillon allemand soit toujours au-dessus.
+- Barres d'efficacité de l'équipage de la page d'efficacité de l'équipage corrigées et entièrement repensées. Les barres évoluent désormais dans le bon sens selon l'état actuel de l'équipage/de l'efficacité. Les pourcentages de variation des barres ne sont pas tout à fait exacts et ne doivent pas être pris pour argent comptant, mais ils sont assez justes pour vous donner une idée de ce qui se passe dans votre sous-marin et de la façon dont certaines capacités spéciales de l'équipage peuvent influer sur l'efficacité des systèmes/de l'équipage.
+- Ajout des barres d'efficacité des pompes et de l'équipe de quart.
+- Mise à jour du tableau d'aide des commandes clavier (touche F1) : touche F11 - chargement des torpilles en immersion, touche F12 - transfert des torpilles de réserve extérieures.
+- Patch "units visual sensor affected by available light" ajusté et réactivé dans le snapshot TWoS du Generic Patcher (restaurez le snapshot pour activer les changements).
+- Composition des convois des dernières années de guerre entièrement revue et modifiée. À partir de 1943, il sera beaucoup plus difficile de trouver un convoi sans au moins quelques vieilles frégates d'escorte, sauf dans certaines eaux très lointaines.
+- Description et image du pack d'amélioration d'hydrophone GHG+KDB modifiées : on voit maintenant clairement que votre U-boot sera équipé de deux hydrophones après l'amélioration (le GHG d'origine + le KDB ajouté).
+- Les navires de guerre et destroyers allemands sont désormais entièrement retirés des campagnes de Méditerranée. Seuls les navires auxiliaires et les sous-marins seront présents.
+- Ajout de deux nouvelles commandes dans les menus de dialogue du radio et de l'officier de quart (WO) : Send weather report (envoyer un bulletin météo) et Report the nearest stationary radio source/beacon (signaler la source radio/balise fixe la plus proche).
+- Ajout d'un bonus de moral modéré pour le naufrage de navires marchands et d'un fort bonus de moral pour celui de grands bâtiments de ligne.
+- Suppression de toutes les capacités d'équipage pouvant influer sur les dégâts des torpilles.
+- Ajout de nouvelles capacités actives d'équipage permettant au joueur de désactiver les rapports de contacts sonores et visuels. La capacité "Watch crew off" est limitée à 20 min, tandis que "Hydrophone off" fonctionne en marche/arrêt. Utilisez ces capacités avec prudence, pour des raisons évidentes.
+- Mécanique de moral/motivation de l'équipage repensée et améliorée. Les capacités "Life saving" (de survie) et d'opérations normales ne demandent plus de motivation particulière de l'équipage, tandis que certaines compétences individuelles exigeront toujours un bon moral pour être activées.
+- L'équipage ne refuse plus directement vos ordres lorsque son moral/sa motivation est bas. Vous recevrez à la place une réponse plus appropriée, comme "I'll try Sir" ou "I am doing my best Sir", sans animation de "hochement de tête" etc.
+- Ajout de capacités passives aussi pour les officiers supérieurs : chef mécanicien (Pressure Hull-Critical Spots), officier de quart (Watch Crew) et second (Crew Check, activée par défaut). Voir la description en jeu pour les détails.
+- Ajout de plusieurs capacités d'équipage plus réalistes :
+Torpilleur :
+* Transfert des torpilles de réserve extérieures - à ma connaissance, c'est à ce jour la mise en œuvre la plus réaliste de cette activité dangereuse et exigeante, qui rendra votre sous-marin très vulnérable jusqu'à la fin du transfert.
+* Chargement des torpilles en immersion - capacité du torpilleur à "motiver" ses hommes, qui s'améliore à chaque nouveau niveau.
+* Entretien régulier des torpilles - capacité passive qui garantit des performances et une portée nominales des torpilles.
+Chef mécanicien :
+* Mesures d'épuration de l'air - tirée directement du manuel du Type VIIC. Réduit l'accumulation de CO2 pendant une certaine durée. Utilisable une seule fois par patrouille.
+Maître d'équipage :
+* Last Resort (Dernier recours) - une nouvelle capacité intéressante qui permet au joueur d'envoyer l'équipage dans les couchettes afin d'économiser l'oxygène dans les situations particulièrement désespérées, inspirée de la célèbre fin de "Das Boot".
+Navigateur :
+* Navigation astronomique : ne devrait avoir d'effet qu'avec l'add-on Real Navigation.
+- Divers petits ajustements et corrections.
+- Remerciements particuliers aux derniers soutiens/donateurs exceptionnels de TWoS : Andrew Kassian, Marcelo "lvl4F" Flores, Jeff Klatt, James Belless et surtout Maurizio "Torpedo" Cattaneo pour son énorme don de 100 € ! Merci beaucoup, Commandants ! Heil und Sieg und fette Beute !
+v2.2.10
+- Nouvel écran de chargement. Remerciements particuliers à gap et à Edward Tambunan, qui a repeint la photo (U-96).
+- L'équipe de quart indique désormais aussi le relèvement lorsqu'un groupe d'unités/un convoi est en vue.
+- Instructions de l'infobulle du transfert des torpilles de réserve extérieures améliorées pour éviter toute confusion sur l'utilisation de cette capacité.
+- Le sous-marin du joueur dans le chapitre de campagne Monsun Gruppe (départ "silentotto") devient un type VIIC, car il est encore trop tôt pour le VIIC/41.
+- Le sous-marin du joueur dans le chapitre de campagne Turning Point (départ "silentotto") devient un type VIIC au lieu d'un U-Flak. Pour commencer ce chapitre de campagne avec un U-Flak, activez l'add-on "Campaign  Start_VIIB_UFlaK" avant le début de votre campagne. En jeu normal et sans cet add-on activé, le U-Flak sera proposé au joueur de mi-1943 à la fin de l'année, selon la note actuelle du joueur.
+- Bases de départ de plusieurs campagnes modifiées pour éviter des sauts instantanés inutiles entre bases à la fin d'un chapitre de campagne. Presque tous les transferts de base/flottille seront suivis des messages radio chiffrés et non chiffrés appropriés...
+- Quelques autres petits ajustements et corrections.
+- Page des crédits en jeu mise à jour avec les derniers soutiens/donateurs de TWoS.
+- Un grand merci aux derniers soutiens/donateurs exceptionnels de TWoS : Peter "TheBerbster" Scott, Michal "Palmic" Palma, Alexander Zhavoronko, Robert Jesse Gary, Adrian Spence, Gerhard Pfundt, Enrique Frances, Aitor Avendano Ormaetxea, Jacques Alary, Thomas Oulie, Joachim Thieme.
+v2.2.11
+- Ajout de la solution de Gutted aux voix d'équipage répétitives et agaçantes lors de l'utilisation de certaines fonctions en jeu : réglages des torpilles (salve, profondeur, vitesse, réglages du pistolet), tracé de route sur la carte etc...
+- Le modificateur "visual sensor affected by available light" de toutes les unités IA passe de 0.0 à 0.5. Cela devrait réduire efficacement la distance de repérage globale de toutes les unités IA du jeu. (Désactivez tous les patchs dans votre Generic Patcher et restaurez de nouveau le snapshot pour activer les changements*)
+- Le temps de récupération du transfert des torpilles de réserve extérieures passe de sept à deux jours. (cet ajustement nécessite de commencer une nouvelle campagne*)
+- Précision réduite des canons de 3 pouces et de 4,7 pouces montés sur certains navires marchands alliés.
+- Remerciements particuliers aux derniers soutiens/donateurs exceptionnels de TWoS : Michael Von Franck, Charles Dellipizzi, Stephen Allen et Robert Lansdell.
+v2.2.12
+- Lignes de trafic maritime de la Baltique en début de guerre modifiées.
+- Corrigé un problème où des navires marchands polonais tentaient parfois de passer par le canal de Kiel en essayant de rejoindre la Grande-Bretagne pendant l'invasion de la Pologne.
+- Les navires polonais en fuite sont désormais tirés de la liste de la Pologne libre (Free Poland), afin que le joueur puisse les attaquer sans pénalité même après la conquête de la Pologne.
+- Opération Weserübung retravaillée : dates de départ, routes et composition des groupes des forces navales britanniques et allemandes. *Note : les opérations près des côtes ne peuvent pas être simulées à cause des limites de l'IA.
+- Suppression du nombre excessif de forces navales britanniques et allemandes pendant l'invasion de la Norvège.
+- Corrigé un problème où les forces navales britanniques disparaissaient simplement une fois leur dernier point de route atteint pendant l'opération Weserübung. Elles patrouilleront désormais la zone désignée pendant plusieurs jours, puis retourneront à Scapa Flow.
+- Modification/ajout d'une série de messages radio qui indiqueront au joueur comment se comporter pendant l'opération Weserübung, quand commencer et cesser d'attaquer les navires norvégiens...
+- Toutes les modifications de campagne nécessitent de commencer une nouvelle campagne pour être activées, mais ce n'est pas obligatoire si la date de votre partie en cours est bien au-delà d'avril 1940.
+- Le modèle 3D du destroyer polonais Grom est remplacé par la classe R britannique, plus fidèle à l'histoire, au lieu de la classe Tribal utilisée jusqu'ici.
+- Remerciements particuliers aux derniers soutiens/donateurs exceptionnels de TWoS qui permettent à cette extension de continuer : Michael Meuren, Thomas "excel4004" Pentenrieder et Robert "bstanko6" Stanko.
+v2.2.13
+- Le destroyer polonais ORP Wicher est désormais représenté fidèlement en jeu par un clone du Bourrasque, car le vrai ORP Wicher était une copie de ce destroyer français.
+- Corrigé l'absence occasionnelle des messages radio "Start of hostilities against Poland" (début des hostilités contre la Pologne) au début de l'opération Himmler (invasion de la Pologne).
+- Légère réduction des paramètres de difficulté des capteurs visuels des navires marchands et des navires de guerre.
+- Compétence des forces navales polonaises de la baie de Dantzig réduite à "average" (moyenne).
+- Légère augmentation de la durée de la capacité "Disable watch crew reports" de l'officier de quart, pour laisser passer les contacts sans importance plus efficacement et sans chute de la compression du temps (TC).
+- La commande de la touche F7 active/désactive désormais simultanément les états d'équipage de poste de combat de niveau 1 et 2, et remet aussi les canons en position neutre lorsque la commande est désactivée.
+- Nombreuses descriptions d'infobulles améliorées pour divers éléments et commandes de l'interface, afin de dissiper la confusion des joueurs. (mode voyage etc)
+- Descriptions d'infobulles et instructions améliorées pour certaines capacités actives et passives de l'équipage (chargement des torpilles en immersion, transfert des torpilles de réserve extérieures, mesures d'épuration de l'air etc).
+- Ajout d'un message d'avertissement dans l'écran principal des réglages de jeu, qui signale au joueur que les réglages de jeu de la campagne en cours ne peuvent être modifiés que depuis le bunker.
+- Messages de la boîte de dialogue TDC du second retravaillés pour les joueurs qui ont du mal à comprendre la procédure optionnelle de TDC automatique dans TWoS (XO: Lock target again to calculate auto TDC solution => Auto TDC is active!).
+- Page des crédits TWoS en jeu mise à jour avec les derniers soutiens/donateurs exceptionnels de TWoS : Hubert Dewey, Fernand Delfosse, Ludwig Diebel, Joerg Krieger, Carlos Jesús Bustos Moreno, Joseph "TM=Bluntman" Dewey et Janne Aatrakoski. Merci beaucoup et bonne chasse, Commandants !
+v2.2.14
+- Ajout de descriptions d'infobulles expliquant comment utiliser les fonctions intégrées Navmarks/Supermars.
+- Fichier events.ini mis à jour par Tonci87. Dates des bulletins d'information de la station de radio Grossdeutscher Rundfunk corrigées pour toute la durée de la guerre.
+- Dialogues TDC du second améliorés - Auto TDC active/inactive.
+- Ajout des canons à obus éclairants et des sifflets manquants pour plusieurs types de navires marchands et de croiseurs auxiliaires.
+- Ajout des projecteurs manquants pour plusieurs types de navires marchands et de croiseurs auxiliaires.
+- Corrections historiques des listes des nations, suggérées par kapuhy.
+- Diverses corrections et améliorations "sous le capot" des fichiers de campagne.
+- Page des crédits TWoS en jeu mise à jour avec les derniers soutiens/donateurs exceptionnels de TWoS : Sebastian Loof, Isaac Bordelon et Ernesto Sanchez Lliso. Merci beaucoup et bonne chasse, Commandants !
+v2.2.15
+- Corrigé des fautes de frappe dans le fichier Events.ini qui pouvaient provoquer un plantage (CTD) à certaines dates.
+- Remerciements particuliers aux derniers soutiens/donateurs exceptionnels de TWoS : Margot Kalus, Nik05 et Gene Davidson ! Merci beaucoup, Commandants ! Heil und Sieg und fette Beute !
+v2.2.16
+- Temps de récupération de la capacité de transfert des torpilles extérieures du torpilleur réduit à un peu plus de 10 heures, pour simuler le repos de l'équipage après cette tâche compliquée et risquée.
+- Suppression de l'animation défectueuse des rails de grenades anti-sous-marines des destroyers importés Bourrasque et Chacal.
+- Ajout d'une traduction claire et sans ambiguïté de chaque élément de la page systèmes/équipement du sous-marin, visible dans la partie basse de la page (zone de description technique).
+v2.2.17
+- Correction de KSD Commander : la connexion au serveur KSD est de nouveau possible, ce qui rétablit toutes les fonctions de ce programme (chat en ligne et comparaison des statistiques).
+- Les add-ons optionnels de commandes d'interface du radio (envoi des rapports de contact et d'état) font désormais partie du mod principal par défaut.
+- Ajout de trois nouveaux add-ons optionnels : "Remove Map Plastic Cover", qui rend divers éléments de la carte de navigation bien plus visibles, "Officer Icons as Stations", les icônes d'officiers alternatives de Captain America adaptées à TWoS, et "Env Settings - Brighter Nights", la solution Dyn Env de gap pour les nuits jugées trop sombres par certains utilisateurs.
+- Ajout d'une série plus complète et encore améliorée de messages radio d'instructions de transfert de campagne/flottille, envoyés au joueur à la fin de chaque chapitre de campagne.
+- Profondeur d'endommagement des récepteurs de l'hydrophone KSD augmentée.
+- Nouvelles textures haute résolution des pavillons de plusieurs nations.
+- Divers éléments de l'interface réorganisés et améliorés (page des systèmes du sous-marin, journal du commandant etc). Un grand merci à Serega, qui m'a permis de m'inspirer de son add-on russe pour TWoS !
+- Nouveau dégradé de couleurs de la carte de navigation, plus réussi.
+- Combinaison et ajustement de nombreux éléments graphiques de divers mods d'environnement pour obtenir l'environnement le plus réaliste possible. Graphismes d'environnement améliorés, ciel, nuages, eau et brouillard plus réalistes (crédits à W_clear, gap et Serega !).
+- Réintégration d'un petit ajustement de TDW : le reflet de la surface de l'eau varie selon la lumière disponible.
+- Les images de chargement d'origine (illustrations) sont remplacées par d'authentiques photos colorisées de la bataille de l'Atlantique.
+- Série de corrections, d'améliorations et de textures à canal alpha de Kapuhy pour le Schute_M1 (Motor-Hafenschute).
+- Nouveau modèle 3D du Leigh Light par gap.
+- Quelques réglages d'options OFEV ajustés.
+- Remerciements particuliers au dernier soutien/donateur exceptionnel de TWoS : Maurizio "Torpedo" Cattaneo ! Merci beaucoup, Commandant !
+v2.2.18
+- Ajout du "Ghost Ships Fix" de Kapuhy, un grand nombre d'améliorations et de corrections d'équipement/d'équipage de pont pour de nombreux navires côtiers et autres importés de SH3/SH4.
+- Ajout d'une série d'améliorations pour la campagne "Operation Drumbeat" proposées par Tonci87 (dates de début/fin des objectifs de flottille et messages radio d'instructions).
+- Ajout d'un tableau spécial contenant les corrections pour le calcul manuel de la latitude à midi local apparent dans le monde de SH5/TWoS, pour les commandants qui veulent naviguer entièrement à la main avec le sextant intégré. (Charts-Real navigation-LAN corrections)
+- Corrigé un problème ancien du jeu d'origine/OHII où des bases aériennes encore inactives faisaient apparaître des groupes d'avions avant leur date d'activation.
+- Intégration d'un nouveau type de navire au format gr2 correct : le Small Motor Coaster créé par Kapuhy !
+- Ajout d'un réseau de lignes de trafic côtier pour divers théâtres d'opérations dans toutes les campagnes, utilisé par les caboteurs, chalutiers et autres navires côtiers disponibles dans le jeu (Royaume-Uni, Scandinavie, France, Espagne, Méditerranée etc).
+- Couches de campagne du trafic, des convois et des paquebots, et lignes de trafic maritime repensées pour tous les chapitres de campagne.
+- Ajout d'au moins 30 à 40 % de trafic maritime individuel supplémentaire (groupes de 1 à 2 navires) pour de nombreux ports jusque-là inutilisés, dans tous les chapitres de campagne. Les eaux relativement sûres et protégées paraîtront désormais bien plus vivantes.
+- Corrigé un grand nombre d'erreurs et de bizarreries des fichiers de campagne d'origine et d'OHII. Ajout aussi de nombreuses autres petites corrections et améliorations du jeu.
+- Zones de menace maritime repensées, qui redirigent correctement le trafic maritime pendant son trajet. Fini les bizarreries comme des navires marchands alliés près des ports/de l'espace aérien sous contrôle de l'Axe ou des ravitailleurs allemands dans la Manche.
+- Ajout du sous-marin Type-XIV "vache à lait" (milk-cow) à la liste allemande ; il participera aux opérations de ravitaillement en mer des sous-marins entre début 1942 et mi-1944.
+- En plus du ravitailleur Dithmarschen (Dithmarschen Supply Ship), les croiseurs auxiliaires allemands et quelques autres types de navires marchands participeront désormais eux aussi aux opérations de ravitaillement des U-boote.
+- Un grand merci aux derniers soutiens/donateurs exceptionnels de TWoS : Thomas "excel4004" Pentenrieder, Peter "THEBERBSTER" Scott, Peter Tregear, Matthias Giebichenstein, Ioannis Voulimeneas, Attila Kriszt, Stanislav Shchebetov, Thomas R Flaherty, Javier Benedicto Higuera, Stefano "Procione"" Scalmani, Dale Francisco, Jacques Alary et John Wall.
+v2.2.19
+- L'ancien cargo mixte C-3 de SH3 a été remplacé par un nouveau modèle 3D très détaillé et superbe, créé par Rosomaha !
+- Fichiers et performances mis à jour pour le Small motor Coaster de Kapuhy, ajouté récemment.
+- Légère augmentation des intervalles de réapparition des bateaux de pêche et autres chalutiers que l'on peut rencontrer dans les eaux côtières de diverses nations. Positions des nœuds des zones de pêche ajustées.
+- Ajout/repositionnement de patrouilles de destroyers alliés à plusieurs points de passage obligés du trafic maritime près des eaux côtières, comme Gibraltar, les approches nord-ouest et sud-ouest britanniques etc.
+- La majorité du trafic neutre à destination des eaux britanniques dans les premières années de guerre a été remplacée par les "free nations" appropriées. Cela signifie que désormais tous les navires feux éteints rencontrés dans les eaux britanniques, même sous le pavillon d'une nation alors neutre (comme la Suède, le Danemark etc), seront des cibles valides et le joueur ne recevra pas de points de pénalité en cas de naufrage. L'utilisation de l'add-on optionnel "Neutrals Illuminated Only_Until [Date]" pour TWoS est aussi fortement recommandée.
+- Quelques autres petits ajustements et corrections.
+- Remerciements particuliers aux derniers soutiens/donateurs exceptionnels de TWoS : Larry Shirley, John Carlson, Victor Nunez Riera, Ulrich Bäumler et Kostyantyn Davydov. Bonne chasse, Commandants !
+v2.2.20
+- L'add-on Neutral Illuminated Only until_[Date] est désormais intégré au mod principal et ne peut plus être désactivé. Les nations temporairement neutres (comme la Norvège, l'Islande, les USA etc) n'utiliseront donc des navires éclairés que jusqu'à ce qu'elles déclarent la guerre à l'Allemagne ou rejoignent la coalition alliée ou celle de l'Axe. (Note : vous pourrez voir lors de la prochaine patrouille ou des deux suivantes quelques navires buggés sans texture/peinture, mais le problème se réglera de lui-même assez vite).
+- Ajout de la dernière version du pack "Little_Ships", qui contient plusieurs nouveaux caboteurs, pétroliers et chalutiers, entièrement créés de zéro par Kapuhy !. Pour plus d'informations, voir "Silent Hunter 5\The Wolves of Steel - Documentation\Other Readme Files and Docs\Kapuhy's Little Ships - Documentation".
+- Ajout de la dernière version du superbe cargo mixte C-3 de Rosomaha, avec de nombreuses améliorations.
+- Ajout du nouveau patrouilleur Fairmile B Motor Launch de Kapuhy aux couches de campagne normales de défense des ports.
+- Ajout des superbes Wooden Lifeboats (canots de sauvetage en bois) de Targor en add-on optionnel. Un léger gel du jeu peut se produire sur les systèmes moins puissants lorsque ces canots apparaissent ; c'est pourquoi il est optionnel.
+- Ajout de l'add-on optionnel "Missing Nav Map Coordinates_Fix", qui résout le problème des coordonnées manquantes/masquées de la carte de navigation pour ceux qui utilisent de grandes résolutions d'écran.
+- Retour aux fichiers d'intérieur CR.gr2 et sim d'origine de SteelViking, pour éliminer certains plantages occasionnels lorsque la partie est sauvegardée puis rechargée sans quitter le jeu.
+- Missions de patrouille corrigées dans la campagne Monsun. Ajout des coordonnées des zones de patrouille près de la côte africaine.
+- Certains add-ons optionnels ont été renommés pour mieux faire comprendre leur fonction.
+- Grand nombre d'ajustements et de corrections pour améliorer la stabilité du jeu avec les unités ajoutées récemment.
+- Divers petits ajustements et corrections.
+- Remerciements particuliers au dernier soutien/donateur exceptionnel de TWoS : Francois Coussement. Bonne chasse, Commandants !
+v2.2.21
+- Lignes de trafic de campagne modifiées et revues pour garantir que, dès début octobre 1939, tous les navires FEUX ÉTEINTS à destination des ports britanniques puissent être considérés comme hostiles, quelles que soient leurs marques de nations alors neutres (comme la Norvège, la Suède, le Danemark, la Finlande etc).
+- Lignes de trafic de campagne modifiées et revues autour de la chute de la France en juin 1940, pour éviter de couler par erreur des navires français amis autour du Royaume-Uni et dans d'autres zones de chasse légitimes des U-boote, puisqu'ils y apparaîtront comme des cibles feux éteints légitimes (le jeu considère les unités françaises comme amies dès que la France tombe et que ses ports "passent au bleu").
+- Corrigé un problème où les convois alliés des campagnes de Méditerranée tentaient parfois de "se faufiler" entre la Sicile et l'Italie continentale.
+- Diverses autres corrections de campagne, concernant surtout du trafic illogique et mal placé qui peut parfois apparaître lorsqu'une nation "change de camp" de l'Axe aux Alliés et inversement.
+- Ajout d'un nouveau type de navire marchand à la liste de plusieurs nations : le superbe "Raised Quarterdecker", entièrement créé de zéro par Kapuhy !
+- Description et messages affichés de l'add-on Campaign Advance Verifier_Testing modifiés. Lisez bien la nouvelle description "More info" de cet add-on dans JSGME.
+- Messages radio d'instructions de transfert de campagne/flottille modifiés pour correspondre aux récents changements de description de l'add-on Campaign Advance Verifier_Testing.
+- Désactivation des patchs Collateral Damage du Generic Patcher dans le snapshot, pour un meilleur calcul de la répartition des dégâts, tant pour les sous-marins jouables que pour les autres unités. Fini la proue qui explose quand une torpille touche la poupe du navire, ou les hélices endommagées si votre sous-marin percute quelque chose de face. Certains grands navires et navires de guerre demanderont plus souvent plus d'une torpille bien placée pour couler, ce qui est somme toute plus réaliste. (Lancez TDW Generic Patcher et restaurez de nouveau le snapshot si vous voulez activer les changements).
+- Messages Auto TDC de la boîte de dialogue du second modifiés et réorganisés. Après que vous avez marqué le navire, le second vous annonce "Auto TDC solution are set! Fire when ready!", donc si quelqu'un demande encore "comment utiliser le TDC automatique dans TWoS", je l'abats personnellement avec mon pistolet Luger !
+- Probabilité d'activation des radiophares non directionnels dans les ports augmentée à 80-90 % et intervalle réduit (12 h), ce qui peut aider les commandants en navigation réelle à bien positionner leur bateau pour entrer au port par mauvais temps.
+- Instructions d'installation PDF officielles mises à jour pour refléter les changements récents.
+- Ajout des noms des récents donateurs et soutiens de TWoS sur la page officielle des crédits en jeu : Gregory Prichard, John Damuth,  Lenny Miller, Jacques Alary, Dimitris Triantis, Antti Komulainen, Wolfgang Moog. Merci beaucoup, Commandants, et j'espère que vous profiterez de TWoS longtemps !
+v 2.2.22
+- Nouvelles améliorations et corrections des lignes de trafic de campagne : plusieurs lignes de trafic de Méditerranée redirigées, sur lesquelles des navires au service de l'Axe s'approchaient trop des eaux contrôlées par les Alliés.
+- Les goélettes côtières (petits navires marchands à voiles) passent dans la catégorie de navires appropriée (Coastal vessels), pour qu'on ne les voie plus sur les longues routes océaniques.
+- Ajout d'une carte réaliste en carroyage KM visible sur la table du navigateur dans le poste central.
+- Ajout d'une infobulle 8/16/32 km pour le cadran de portée du radar.
+- L'appareil radar est remonté d'environ 10-15 cm pour que l'écran radar soit plus visible même lorsque le joueur n'occupe pas le poste (utile pour les premiers radars sans balayage sur 360°).
+- Corrigé une erreur de l'éditeur GR2 pour la salle des torpilles arrière.
+- Les manomètres d'air comprimé du poste central agissent indépendamment, simulant plusieurs réserves d'air comprimé (0-50 % et 50-100 %).
+- Forme des vagues par vent faible modifiée pour un aspect de la mer et un comportement du U-boot plus réalistes.
+- Intervalles de récupération des unités des lignes de trafic côtier augmentés d'environ 0,5 jour et probabilités réduites de former de plus grands groupes côtiers de 3 navires ou plus.
+- Suppression des données de distance du "bearing to nearest stationary radio source/beacon" du radio ; intervalles d'activation des NDB portés à 4 h.
+- Ajout de capacités radar aux sirènes d'alerte aérienne pour un meilleur comportement en jeu et une réaction plus rapide.
+- Ajustements de Airstrikes.cfg : facteur d'atténuation augmenté, modificateurs de compétence des AB réduits.
+- Chasseurs-bombardiers Mosquito déplacés de la catégorie "bombers" vers la catégorie "fighters", plus appropriée pour ce type d'avion.
+- Nombre de bombardiers/bombardiers-torpilleurs disponibles réduit dans les groupes AB et AC, pour éviter le problème d'apparition excessive d'avions qui peut corrompre les sauvegardes et/ou faire planter le jeu (CTD).
+- Minimum 2 navires d'escorte : groupes de trafic maritime modifiés pour garantir qu'au moins 2 navires d'escorte soient affectés à la protection d'un convoi si le jeu décide de faire apparaître une protection pour ce groupe, car un navire d'escorte seul ne réagit pas très bien et ignore simplement la menace la plupart du temps.
+- Composition de certains groupes navals/convois modifiée pour une apparence et un comportement en jeu plus réalistes.
+- Un grand merci aux derniers soutiens/donateurs exceptionnels de TWoS : Michael "Skin-nl" Kotte et Leslie Green ! Merci beaucoup, Commandants ! Je vous souhaite à tous un joyeux Noël, une bonne année et bonne chasse avec les Wolves !
+v 2.2.23
+- Nouvel add-on : le "New Sextant" de YellowSubmarine, qui ajoute le temps universel au sextant du jeu et une série de corrections pour les objets célestes, pour une navigation astronomique complète dans SH5. Notez que le New Sextant n'apparaîtra dans votre JSGME qu'après avoir activé l'add-on normal "Real Navigation".
+- Ajout d'une série d'almanachs nautiques et de tables dédiés d'Alpheratz, qui rendent enfin possible le rêve d'une navigation astronomique complète dans le monde de SH5, avec le Soleil et les étoiles ! Ajout aussi d'un document avec le lien vers les tutoriels vidéo de grande qualité d'Alpheratz sur sa chaîne YT, qui permettront même aux joueurs occasionnels de SH5 de maîtriser cet art assez facilement et sans grand effort. Un immense merci à Alpheratz ! Abonnez-vous à sa chaîne et soutenez son travail ! Pour plus d'informations, voir le dossier TWoS Documentation, section Real Navigation.
+- Ajout des nœuds radar R01 manquants pour les destroyers et frégates. Tous les navires concernés pourront désormais utiliser l'équipement radar qui leur est attribué pendant la période prévue. Merci à Kapuhy de l'avoir remarqué.
+- Ajout des frégates de classe Captain de Kapuhy à la liste des navires britanniques !
+- Suppression de la capacité des escorteurs du milieu/de la fin de la guerre à détecter les contacts en surface avec leurs hydrophones. Ils ne peuvent désormais détecter un sous-marin en surface que visuellement ou au radar. Seuls les hydrophones les plus modernes, disponibles vers la fin de la guerre et sur très peu de types d'escorteurs, conserveront une capacité partielle à détecter les contacts en surface.
+- Durée de la capacité "Stop reporting visual contacts" de l'officier de quart portée à 1 heure, pour faciliter le passage des eaux côtières à la haute mer avec moins de chutes de TC. (Dans votre campagne en cours, la durée restera de 30 min jusqu'au redémarrage de la campagne ou à une nouvelle offre de sous-marin du BdU, même si le menu de dialogue affiche "1 hour").
+- Composition de certains convois de fin de guerre réorganisée pour éviter l'apparition occasionnelle de navires neutres éclairés dans ces convois.
+- Suppression des escorteurs américains et de la majorité des cargos des premiers convois GM (Gibraltar - Malte) en Méditerranée. Des pétroliers américains peuvent cependant encore apparaître occasionnellement...
+- Réglages de compétence des unités entièrement réorganisés sur toute la durée de la guerre dans tous les chapitres de campagne, de average/competent au début à veteran/elite vers la fin de la guerre.
+- Nombre d'escorteurs affectés réduit dans quelques convois de fin de guerre comptant un nombre extrême de destroyers, pour réduire l'impact sur les FPS du jeu.
+- Ajout de quelques messages chiffrés manquants d'ordres du BdU de transfert de base.
+- Prise en charge d'Encrypted BdU Orders ajoutée pour deux autres chapitres de campagne, Arctic Convoys et The Black Pit.
+- Ajout des données de rayon de patrouille et de durée pour les missions secondaires "intercept" de la campagne. Cela devrait, espérons-le, dissiper la confusion habituelle autour de ce type de missions...
+- Corrigé quelques missions "spy/commando team deliverance" (dépôt d'espions/de commandos) défectueuses du chapitre de campagne Arctic Convoys.
+- Portée d'apparition maximale réduite à 2000 km pour les contacts radio importants (convois et forces navales), avec une durée d'affichage sur la carte de 24 h, et à 500 km pour les contacts radio d'opportunité (navires isolés et radiobalises portuaires), avec une durée d'affichage de 6 h. Ces réglages devraient nettement réduire les agaçantes chutes de TC en haute mer lorsqu'un contact radio est à moins de 40 km.
+- Quelques ajustements de l'Options File Editor/Viewer : la chute de TC lors de la détection d'un contact par les capteurs du sous-marin passe de 30 à 40 km (utile pour chasser à l'hydrophone un convoi qui approche), portée et probabilité augmentées pour que le BdU envoie un rapport de contact ("jaune") si un contact radio d'opportunité est repéré à proximité (dans un rayon de 200 km - 80 % de chances, auparavant 160 km - 70 %) - (Pour activer les changements, lancez "Restore Stock OFEV Settings.bat" qui se trouve dans le dossier "The Wolves of Steel - Documentation").
+- Ajout d'images d'"aperçu" aux add-ons optionnels, d'un petit tutoriel illustré pour la Real Navigation "occasionnelle" etc.
+- Saturation globale du jeu réduite de 10-15 % pour une atmosphère moins "joyeuse".
+- Légère augmentation de la taille du Soleil/de la Lune pour un aspect plus réaliste et des mesures au sextant plus faciles.
+- Suppression de certains tableaux du jeu sans intérêt (affiches de navires) pour faire de la place aux tables de navigation astronomique d'Alpheratz.
+- Le modèle Short Sunderland, utilisé à la place de l'hydravion italien z-501 Gabbiano, a été remplacé par le Bv-138 allemand.
+- Deux nouveaux noms dans la liste des crédits en jeu des moddeurs méritants de TWoS : Alpheratz et YellowSubmarine ! Bienvenue à bord, Commandants !
+- Page des crédits TWoS mise à jour ! Remerciements particuliers aux derniers soutiens/donateurs exceptionnels de TWoS qui permettent à cette extension de continuer : Slaven "Ypsan" Caleta, Robert Hancak, Alexander Sosenko, Alan Brazier, Christopher Kelley, Michael Von Franck, Thomas "excel4004" Pentenrieder et Andreas Ferkaljuk - Merci beaucoup, Commandants, et bonne chasse !
+v2.2.24
+- Corrigé des valeurs incorrectes du diamètre du Soleil/de la Lune dans les scripts Page layout.py.
+- Mise à jour des almanachs et tables de navigation réelle d'Alpheratz et des coordonnées célestes de 37 étoiles de navigation.
+- Le Raised Quarterdecker de Kapuhy a été ajouté à la catégorie des navires côtiers. Ajouté aussi à la liste britannique.
+- Ajout de la flotte française au mouillage et de patrouilleurs dans le port de Toulon dans les campagnes de Méditerranée ; suppression des escorteurs italiens.
+- Musée réorganisé : "Cargo" a été renommé "Large Freighter", tandis que la catégorie absurde "Rare Cargo Ships" est renommée à juste titre "Medium/Small Freighters". Les unités sont réorganisées en conséquence...
+- Un grand merci aux derniers soutiens/donateurs exceptionnels de TWoS : Ryland "SixthFall" Kirzinger et Ross "MacGregor the Hammer" Babcock ! Merci beaucoup, Commandants ! Bonne chasse avec les Wolves !
+v2.2.25
+- Correction des scripts de dialogue de l'équipage dans le chapitre de campagne Turning Point.
+- Quelques petits ajustements et corrections.
+- Un immense merci aux soutiens/donateurs exceptionnels de TWoS qui ont soutenu ce mod au cours de l'année passée : John Cudmore, Constantin Homatyano, Erik Maarleveld, Michael Esquivel, Francois Coussement, Joshua McWilliam, Robert Frantz, James Tipton, Samu "yagura" Rahkila, Jorge Sanchez, Maurizio "Torpedo" Cattaneo, Lasse Pesu et Evert-Jan Bos ! Merci beaucoup et bonne chasse, Commandants !
+v2.2.26
+- Ajout de leurres expérimentaux de début de guerre, disponibles via les améliorations du bunker dès le début de la guerre. Pas très réaliste mais, à cause de certains réglages de l'IRAI de TDW, ils peuvent être assez nécessaires au début de la guerre, surtout en eaux peu profondes. C'est pourquoi j'ai décidé d'intégrer l'ancienne solution de TDW contre les destroyers trop compétents qui apparaîtront parfois dans les premières campagnes. Ces leurres seront toutefois nettement moins efficaces et vous ne pourrez en charger que six.
+- Corrigé des dates de fin de campagne problématiques dans quelques fichiers campaign.cfg.
+- Quelques autres petits ajustements et corrections
+- Manuel de démarrage rapide et conseils de jeu (FAQ) revus et mis à jour pour mieux correspondre aux dernières versions de TWoS.
+- Ajout de fichiers prépatchés au nouvel installateur complet de TWoS v2.2.26, ce qui rend l'installation nettement plus simple et compatible avec toutes les versions du jeu (UConnect, Steam, DVD). Oui, j'aurais dû le faire il y a longtemps mais, mieux vaut tard que jamais.
+- Mise à jour de la page des crédits en jeu des soutiens/donateurs exceptionnels de TWoS.
+v2.2.26.1
+- Mise à jour du contrat de licence (License Agreement)
+- Suppression de l'installation de .NET Framework 4.0 de l'installateur principal.
+v 2.2.27
+- Messages radio et ordres de transfert de campagne/flottille modifiés et adaptés pour donner au joueur des instructions plus claires sur la façon de terminer un chapitre de campagne et de passer au suivant.
+- Suppression de la possibilité pour le joueur d'accoster à sa base d'attache quelques semaines avant le transfert de campagne, pour empêcher de sauter les dates de fin de campagne.
+- Les Wooden Lifeboats de Targor font désormais partie intégrante du mod principal TWoS. L'add-on optionnel a été supprimé.
+- Ajout d'une mystérieuse mission « easter egg », année 1941 — toutes les informations sont classifiées (gardez un œil sur le journal radio).
+- Ajout de nouveaux scripts et réorganisation de l'installateur. En cas de chemin d'installation incorrect, le joueur en sera désormais averti par une simple fenêtre d'invite CMD et l'installation sera annulée.
+- Un merci chaleureux aux incroyables soutiens et donateurs de TWoS qui ont contribué à ce mod au cours des trois dernières années : Brian Martin, René Den Haan, Miguel Pérez Lozano, Yener Yongaci, Dominik Feulner , Ricardo Henk Scheipers, Simon Ellis et Torsten Polifka. Merci beaucoup et bonne chasse, Commandants !
+

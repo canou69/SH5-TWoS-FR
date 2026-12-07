@@ -1,0 +1,13 @@
+
+Dans TWoS, les transferts de campagne dépendent de la date. Cela signifie que, pour déclencher le transfert de campagne, vous devez être EN PATROUILLE lorsque la date de fin du chapitre de campagne en cours est atteinte.
+Le transfert de campagne devrait alors se lancer, ou au plus tard quelques jours après la date de fin. C'est important : veillez donc tout particulièrement à ne pas sauter ces dates à cause d'un retour au port mal calculé...
+La date de fin de la première campagne « Coastal Waters » est le 1er juin 1940, « Happy Times » se termine le 1er mars 1941, etc. 
+En jeu, vous serez averti de l'approche de la date de fin de campagne par l'objectif dédié de transfert de campagne/flottille et par une série de messages radio « rouges » qui commenceront environ un mois avant la date prévue du transfert de campagne.
+
+Cependant, en raison de certains défauts du lanceur de SH5, il est possible que, même une fois la date de fin du chapitre de campagne atteinte, le transfert de campagne ne parvienne pas à se lancer (votre patrouille continue simplement sans aucun objectif de flottille visible).
+
+Cet add-on devrait vous indiquer, au chargement d'une sauvegarde, si le transfert automatique de campagne réussira à la date prévue.
+Notez que si vous obtenez sans cesse des messages "problem detected" (problème détecté), même après 3 ou 4 rechargements ou plus, essayez de quitter complètement le jeu, de relancer Uplay Connect en tant qu'administrateur, puis de démarrer SH5 depuis cette application pour réessayer.
+Notez aussi que des messages "problem detected" occasionnels après votre entrée dans le bunker ou votre sortie peuvent être ignorés.
+
+Cet add-on n'est pas nécessaire pour le jeu normal : il ne sert donc à rien tant que vous n'êtes pas à quelques jours seulement de la date prévue de votre transfert de campagne. 

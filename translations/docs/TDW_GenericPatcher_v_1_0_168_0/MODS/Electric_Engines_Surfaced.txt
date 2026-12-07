@@ -1,0 +1,15 @@
+Ce patch ajoute 3 nouvelles commandes au jeu :
+
+Enable_electrics_surfaced - en surface, passe la propulsion sur les moteurs électriques
+Disable_electrics_surfaced - en surface, repasse la propulsion sur les moteurs diesel
+Toggle_electrics_surfaced - en surface, bascule la propulsion entre moteurs diesel et électriques
+
+Ces commandes ne peuvent être utilisées que par script :
+
+Game.SubmarineCommands.ExecuteCommand()
+
+par exemple :
+
+Game.SubmarineCommands.ExecuteCommand( "Toggle_electrics_surfaced" )
+
+

@@ -1,0 +1,36 @@
+v1.1.0
+
+Contenu des mods add-on TDW :
+
+No_Color_Dashed_Contact_Line_1_1_0 - la ligne de contact de l'hydrophone est en pointillés afin d'en supprimer la précision
+
+No_Contact_Colors_1_1_0 - retire les couleurs des contacts et des lignes de contact
+
+No_contact_shapes_or_colors_1_1_0 - retire toute indication de contacts, c.-à-d. AUCUN contact ne sera affiché sur les cartes. À vous de reporter leurs positions
+
+No_contact_shapes_or_colors_dashed_contact_line_1_1_0 - retire toute indication de contacts et met la ligne de contact de l'hydrophone en pointillés, c.-à-d. AUCUN contact ne sera affiché sur les cartes. À vous de reporter leurs positions
+
+No_contact_shapes_or_colors_no_contact_line_1_1_0 - retire toute indication de contacts ainsi que la ligne de contact de l'hydrophone, c.-à-d. AUCUN contact ne sera affiché sur les cartes. À vous de reporter leurs positions
+
+No_Contact_Tails_1_1_0 - retire les traînées des contacts : vous ne pouvez donc plus savoir dans quelle direction ils se dirigent en regardant les cartes.
+
+
+TDW_Sub_Warship_Merchant_Same_Shape_1_1_0 - toutes les unités (sauf les avions) utiliseront le même symbole sur la carte (il ressemble à une étoile de David)
+
+Waypoint_Contacts_No_Color_1_1_0 - lorsque vous faites glisser un point de route, des contacts « fantômes » apparaissent sur les cartes. Ceci retire les couleurs de ces contacts « fantômes » : vous ne pouvez donc plus distinguer s'ils sont amis, neutres ou ennemis. Ils seront tous affichés en noir.
+
+Waypoint_Contact_No_Symbols_1_1_0 - lorsque vous faites glisser un point de route, des contacts « fantômes » apparaissent sur les cartes. Ceci fait en sorte qu'ils ne soient pas affichés. Remarque : les traînées resteront affichées !
+
+Waypoint_Contacts_No_Tails_1_1_0 - lorsque vous faites glisser un point de route, des contacts « fantômes » apparaissent sur les cartes. Ceci retire les traînées de ces contacts « fantômes ». REMARQUE : l'activer désactive aussi la « traînée » de votre sous-marin indiquant sa direction, et retire également la ligne de solution de tir de la torpille
+
+Waypoint_Contacts_Same_Shape_1_1_0 - lorsque vous faites glisser un point de route, des contacts « fantômes » apparaissent sur les cartes. Ceci donne le même symbole à tous ces contacts « fantômes » (il ressemble à une étoile de David)
+
+Waypoint_Contacts_Same_Shape_No_Color_1_1_0 - lorsque vous faites glisser un point de route, des contacts « fantômes » apparaissent sur les cartes. Ceci donne le même symbole à tous ces contacts « fantômes » (il ressemble à une étoile de David) et retire leurs couleurs : vous ne pouvez donc plus distinguer s'ils sont amis, neutres ou ennemis. Ils seront tous affichés en noir.
+
+
+
+
+
+historique des modifications :
+v1.0.0	- première version officielle
+v1.1.0	- mise à jour pour la compatibilité avec FX_Update 0.0.18 et NewUIs_TDC v6.7.0

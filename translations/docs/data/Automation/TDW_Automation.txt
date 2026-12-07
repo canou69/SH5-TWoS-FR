@@ -1,0 +1,269 @@
+; Modifié par TheDarkWraith pour NewUIs_TDC_7_4_0
+; Modifié le 5/19/2013 à 1730
+;
+;
+; Automatisation
+; Permet au joueur d'automatiser les tâches courantes pendant la patrouille
+; REMARQUE : la dernière commande exécutée n'aura pas de délai (le temps t qui lui est associé sera ignoré) SAUF si cette dernière commande est une commande de boucle
+;
+;
+; format :
+; command,x,y,a,b,c,d,t
+; command est le nom de la commande à exécuter
+; x = paramètre 1 de la commande (doit être une valeur UInt32 !)
+; y = paramètre 2 de la commande (doit être une valeur UInt32 !)
+; a = paramètre 3 de la commande
+; b = paramètre 4 de la commande
+; c = paramètre 5 de la commande
+; d = nombre d'exécutions de la commande (0 = sans limite)
+; t = temps d'attente avant d'émettre la commande suivante (en secondes) REMARQUE : le délai minimal est de 0,1 seconde pour tenir compte du temps de traitement du code
+;
+;
+; N'utilisez pas les commandes ci-dessous, car elles causent des problèmes !
+; Activate_radar,0,0,0,0,0,0,t - active le radar (le met en marche) s'il est installé
+; Deactivate_radar,0,0,0,0,0,0,t - désactive le radar (l'arrête) s'il est installé
+; Radar_continuous_sweep,0,0,0,0,0,0,t
+; Radar_one_sweep,0,0,0,0,0,0,t
+; Rig_for_silent_running,0,0,0,0,0,0,t
+; Secure_from_silent_running,0,0,0,0,0,0,t - fin de la marche silencieuse
+;
+;
+; Pour passer du mode radar à relèvement constant au mode balayage, vous devez connaître le mode actuel et utiliser la commande de bascule :
+; REMARQUE : le jeu démarre en mode radar à balayage continu
+; Radar_toggle_sweep_focus,0,0,0,0,0,0,t
+;
+; Commandes disponibles (tirées de \data\cfg\commands.cfg) :
+;
+; Surface,0,0,0,0,0,0,t - faire surface
+;
+; Periscope_depth,0,0,0,0,0,0,t - aller à l'immersion périscopique.
+;
+; Snorkel_depth,0,0,0,0,0,0,t - aller à l'immersion schnorchel
+;
+; Get_depth_under_sub_keel,0,0,0,0,0,0,t - obtenir la profondeur sous la quille du sous-marin
+;
+; Knuckle_port,0,0,0,0,0,0,t - virage de 90 degrés à bâbord
+;
+; Double_knuckle_port,0,0,0,0,0,0,t - virage de 90 degrés à bâbord, suivi d'une courte ligne droite, puis d'un autre virage de 90 degrés à bâbord
+;
+; Knuckle_starboard,0,0,0,0,0,0,t - virage de 90 degrés à tribord
+;
+; Double_knuckle_starboard,0,0,0,0,0,0,t - virage de 90 degrés à tribord, suivi d'une courte ligne droite, puis d'un autre virage de 90 degrés à tribord
+;
+; Deploy_decoys,0,0,0,0,0,0,t - lance des leurres (générateurs de bruit)
+;
+; REMARQUE : la mise en marche du radar se trouve plus bas, dans les commandes supplémentaires
+; Radar_turn_off,0,0,0,0,0,0,t - arrête le radar
+;
+; Radar_toggle_on_off,0,0,0,0,0,0,t - met le radar en marche ou l'arrête (bascule)
+;
+; Radar_toggle_range,0,0,0,0,0,0,t - bascule la portée du radar entre courte et longue
+;
+; REMARQUE : le balayage unique du radar se trouve plus bas, dans les commandes supplémentaires
+; Radar_toggle_sweep_focus,0,0,0,0,0,0,t - bascule le radar entre le mode relèvement constant et le mode balayage
+;
+; Rise_whole_periscope,0,0,0,0,0,0,t - lever entièrement le périscope d'attaque
+;
+; Lower_whole_periscope,0,0,0,0,0,0,t - baisser entièrement le périscope d'attaque
+;
+; Rise_whole_obs_periscope,0,0,0,0,0,0,t - lever entièrement le périscope d'observation
+;
+; Lower_whole_obs_periscope,0,0,0,0,0,0,t - baisser entièrement le périscope d'observation
+;
+; Secure_from_silent_running,0,0,0,0,0,0,t - fin de la marche silencieuse
+;
+; Ahead_slow,0,0,0,0,0,0,t - Avant très lente
+;
+; Ahead_one_third,0,0,0,0,0,0,t - Avant lente (1/3)
+;
+; Ahead_standard,0,0,0,0,0,0,t - Avant demi
+;
+; Ahead_full,0,0,0,0,0,0,t - Avant toute
+;
+; Ahead_flank,0,0,0,0,0,0,t - Avant vitesse maximum
+;
+; Back_slow,0,0,0,0,0,0,t - Arrière très lente
+;
+; Back_standard,0,0,0,0,0,0,t - Arrière demi
+;
+; Back_full,0,0,0,0,0,0,t - Arrière toute
+;
+; Back_emergency,0,0,0,0,0,0,t - Arrière urgence
+;
+; All_stop,0,0,0,0,0,0,t - Machines stop
+;
+; Return_to_course,0,0,0,0,0,0,t - reprendre le suivi des points de route
+;
+; Report_nearest_visual_contact,0,0,0,0,0,0,t - obtenir le contact visuel le plus proche repéré par l'équipage
+;
+; Report_nearest_radio_contact,0,0,0,0,0,0,t - signaler le contact radio le plus proche reçu/détecté
+;
+; Report_nearest_sound_contact,0,0,0,0,0,0,t - signaler le contact sonore le plus proche détecté.
+;
+; Report_nearest_warship_sound_contact,0,0,0,0,0,0,t - signaler le contact sonore de navire de guerre le plus proche détecté
+;
+; Hydrophone_normal_sweep,0,0,0,0,0,0,t - effectuer des balayages normaux à l'hydrophone
+;
+;
+; Commandes supplémentaires :
+;
+; format :
+; command,x,y,a,b,c,d,t
+; command est le nom de la commande à exécuter
+; x = paramètre 1 de la commande (doit pouvoir être converti en valeur flottante !)
+; y = paramètre 2 de la commande (doit pouvoir être converti en valeur flottante !)
+; a = paramètre 3 de la commande
+; b = paramètre 4 de la commande
+; c = paramètre 5 de la commande
+; d = nombre d'exécutions de la commande (0 = sans limite)
+; t = temps d'attente avant d'émettre la commande suivante (en secondes) REMARQUE : le délai minimal est de 0,1 seconde pour tenir compte du temps de traitement du code
+;
+;
+; Set_Time_Compression,x,0,0,0,0,0,t - règle la compression du temps sur la valeur x (x doit être une puissance de 2 !)
+;
+; Sweep_Scope,x,y,a,b,c,0,t - balaie avec le périscope d'un début à y degrés jusqu'à une fin à a degrés. La durée du balayage de y à a est déterminée par b. La commande suivante sera émise après le temps t (le temps t ne commence qu'une fois le balayage terminé). x = numéro du poste de visée (0 = attaque, 1 = observation, 2 = UZO). c est un nombre décimal représentant les bits activés pour les options suivantes (utilisez la calculatrice de Windows pour saisir le nombre binaire, puis convertissez-le en décimal) :
+;	cette fonction attend que le poste de visée soit visible (elle attend 15 secondes ; s'il n'est pas visible, une commande de saut est émise)
+;	bit 0 = verrouiller le contact quand un contact est repéré (si le bit 2, 3, 4 ou 5 n'est pas activé, le contact sera immédiatement déverrouillé)
+;	bit 1 = prendre le cap du contact quand un contact est repéré
+;	bit 2 = arrêter le balayage quand un contact est repéré
+;	bit 3 = arrêter le balayage et suivre la cible quand un contact est repéré
+;	bit 4 = suspendre le balayage quand un contact est repéré
+;	bit 5 = suspendre le balayage et suivre la cible quand un contact est repéré
+;	bit 6 = mettre le jeu en pause (et donc aussi suspendre le balayage) quand un contact est repéré
+;	bit 7 = abandonner le script quand un contact est repéré
+;	bit 8 = informer l'utilisateur qu'un contact a été détecté
+;
+; Activate_Scope_Station,x,0,0,0,0,0,t - active un poste de visée, où x = numéro du poste de visée (0 = attaque, 1 = observation, 2 = UZO)
+;
+; Leave_Scope_Station,0,0,0,0,0,0,t - quitte le poste de visée et ramène l'avatar là où il était
+;
+; Activate_NavMap_Station,0,0,0,0,0,0,t - active le poste de la carte de navigation
+;
+; Leave_NavMap_Station,0,0,0,0,0,0,t - quitte le poste de la carte de navigation et ramène l'avatar là où il était
+;
+; Set_new_depth,x,0,0,0,0,0,t - plonge à une profondeur de x mètres. REMARQUE : nombres entiers positifs uniquement !
+;
+; Set_new_depth_relative,x,0,0,0,0,0,t - plonge à une profondeur égale à la profondeur actuelle + x. REMARQUE : nombres entiers positifs uniquement !
+;
+; Set_new_course,x,0,0,0,0,0,t - règle la route par rapport à la route actuelle. REMARQUE : nombres entiers uniquement
+;
+; Set_new_heading,x,0,0,0,0,0,t - règle un nouveau cap. REMARQUE : nombres entiers positifs uniquement
+;
+; Set_new_speed,x,0,0,0,0,0,t - règle la nouvelle vitesse (valeur + ou -, peut être un nombre décimal)
+;
+; Radar_turn_on,0,0,0,0,0,0,t - met le radar en marche
+;
+; Radar_make_one_sweep,0,0,0,0,0,0,t - effectue un balayage unique du radar (s'il est installé)
+;
+; Radar_set_continuous_sweep_mode,0,0,0,0,0,0,t - met le radar en mode balayage continu
+;
+; Radar_set_constant_bearing_mode,0,0,0,0,0,0,t - met le radar en mode relèvement constant
+;
+; Enable_silent_running,0,0,0,0,0,0,t - passe en marche silencieuse (bruit minimal)
+;
+; Disable_silent_running,0,0,0,0,0,0,t - fin de la marche silencieuse
+;
+; Advanced_knuckle,x,y,a,b,c,0,t - exécute un virage de x degrés à la profondeur y et à la vitesse a. Une fois le virage terminé, la vitesse sera réglée sur la vitesse b et la profondeur sur c. x = degrés de virage. y = nouvelle profondeur (9999 pour la profondeur actuelle). a = nouvelle vitesse pendant le virage (9999 pour la vitesse actuelle - peut être + ou - et un nombre décimal). b = nouvelle vitesse après le virage (9999 pour la vitesse de départ - peut être + ou - et un nombre décimal). c = nouvelle profondeur (9999 pour la profondeur de départ). REMARQUE : profondeur, vitesse et route seront exécutées en même temps !
+;
+; Activate_hydrophone_station,0,0,0,0,0,0,t - active le poste hydrophone
+;
+; Leave_hydrophone_station,0,0,0,0,0,0,t - quitte le poste hydrophone
+;
+; Sweep_hydrophone,x,y,a,b - balaie à l'hydrophone d'un début à x degrés jusqu'à une fin à y degrés. La durée du balayage de x à y est déterminée par a. La commande suivante sera émise après le temps t (le temps t ne commence qu'une fois le balayage terminé). b est un nombre décimal représentant les bits activés pour les options suivantes (utilisez la calculatrice de Windows pour saisir le nombre binaire, puis convertissez-le en décimal) :
+;	cette fonction attend que le poste de visée soit visible (elle attend 15 secondes ; s'il n'est pas visible, une commande de saut est émise)
+;	bit 0 = informer l'utilisateur qu'un contact a été détecté
+;	bit 1 = prendre le cap du contact quand un contact Inconnu est détecté
+;	bit 2 = prendre le cap du contact quand un contact Navire de guerre est détecté
+;	bit 3 = prendre le cap du contact quand un contact Marchand est détecté
+;	bit 4 = arrêter le balayage quand un contact Inconnu est détecté
+;	bit 5 = arrêter le balayage quand un contact Navire de guerre est détecté
+;	bit 6 = arrêter le balayage quand un contact Marchand est détecté
+;	bit 7 = suspendre le balayage quand un contact Inconnu est détecté
+;	bit 8 = suspendre le balayage quand un contact Navire de guerre est détecté
+;	bit 9 = suspendre le balayage quand un contact Marchand est détecté
+;	bit 10 = mettre le jeu en pause (et donc aussi suspendre le balayage) quand un contact est détecté
+;	bit 11 = abandonner le script quand un contact est détecté
+;	bit 12 = régler la compression du temps sur 1 quand un contact est détecté
+;
+; Set_guns,x,y,a,b,c,0,t - règle le canon de pont et la DCA selon les paramètres ci-dessous :
+; si x=
+; -1 = ignorer
+; 0 = armer le canon de pont
+; 1 = désarmer le canon de pont
+; 2 = armer la DCA
+; 3 = désarmer la DCA
+; 4 = armer le canon de pont et la DCA
+; 5 = désarmer le canon de pont et la DCA
+;
+; si y=
+; -1 = ignorer
+; 0 = réglages du canon de pont
+; 1 = réglages de la DCA
+;
+; si a=
+; -1 = ignorer
+; 0 = feu à volonté
+; 1 = cessez le feu
+;
+; si b=
+; -1 = ignorer
+; 0 = courte portée
+; 1 = moyenne portée
+; 2 = longue portée
+;
+; si c=
+;Canons de pont :
+; 0 = viser la passerelle
+; 1 = viser l'armement
+; 2 = viser la ligne de flottaison
+; 3 = viser la coque
+;
+;DCA :
+; 0 = viser les chasseurs
+; 1 = viser les bombardiers
+; 2 = viser n'importe quel avion
+; 3 = cibles en approche
+; 4 = toutes cibles
+;
+; Navigate_from_file,0,0,a,0,0,0,t - effectue une navigation automatique à partir du fichier indiqué par a (n'indiquez pas l'extension ! l'extension .SHN sera ajoutée par le code). Voir \data\Navigation pour des exemples de fichiers de navigation
+;
+; Play_tutorial,x,0,a,0,0,0,t - lance le tutoriel indiqué par a (a ne doit pas avoir d'extension et doit être le nom d'un fichier de tutoriel de \data\Tutorials). x = 1 : démarrage automatique. x = 0 : pas de démarrage automatique.
+;
+; Crash_dive_now,0,0,0,0,0,0,t - déclenche une plongée d'urgence
+;
+; Print_message,0,0,a,0,0,0,t - a est affiché dans la boîte de messages
+;
+; Report_position_celestial,0,0,0,0,0,0,t - (navigation réelle uniquement) le navigateur calcule et annonce la position actuelle par navigation astronomique (selon la météo et son état de santé). Remarque : si le poste de combat est ordonné, le navigateur fera plutôt un point à l'estime.
+;
+; Report_position_deadreckoning,0,0,0,0,0,0,t - (navigation réelle uniquement) le navigateur calcule et annonce la position actuelle à l'estime (selon la météo et son état de santé)
+;
+; Set_travel_mode,x,0,0,0,0,0,t - active ou désactive le mode voyage dans le jeu. x = 0 : mode voyage désactivé. x = 1 : mode voyage activé.
+;
+; Wait_for_time,x,y,a,b,0,0,t - attend que l'heure actuelle du jeu soit l'heure indiquée. x = heure à attendre (format 24 heures). y = minute à attendre. Si a == 0, l'heure GMT est utilisée. Si a == 1, l'heure locale est utilisée. b est le message à afficher dans la boîte de messages quand l'heure est atteinte (laisser vide pour aucun message)
+;
+; Loop,x,0,0,0,0,0,t - répète ce script d'automatisation x fois avant de s'arrêter. Si x = -1, il boucle indéfiniment jusqu'à ce que l'utilisateur l'arrête. REMARQUE : si c'est la dernière commande, son temps t SERA pris en compte
+;
+; Wait,0,0,0,0,0,0,t - attend t secondes
+;
+;
+; Un script d'automatisation se définit en commençant par l'en-tête [AS], suivi du nom du script sur la ligne suivante. Juste après vient l'en-tête [CATEGORY], suivi du nom de la catégorie de ce script. Après la catégorie vient l'en-tête [SUBCATEGORY], qui définit la sous-catégorie du script.  Juste après vient l'en-tête [DESCRIPTION], suivi de votre description du script (qui peut être vide), puis de [DESCRIPTION_END]. Juste après vient l'en-tête [COMMANDS], puis vos commandes ligne par ligne, et enfin [COMMANDS_END].
+;
+; exemple :
+;
+;[AS]
+;bogus_script
+;[CATEGORY]
+;bogus_category
+;[SUBCATEGORY]
+;bogus_subcategory
+;[DESCRIPTION]
+;votre description ici - peut tenir sur plusieurs lignes
+;une autre ligne
+;[DESCRIPTION_END]
+;[COMMANDS]
+;command1
+;command2
+;.....
+;[COMMANDS_END]
+;
+;

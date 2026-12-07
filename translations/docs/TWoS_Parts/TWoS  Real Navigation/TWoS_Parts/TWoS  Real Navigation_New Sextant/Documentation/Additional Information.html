@@ -1,0 +1,119 @@
+<html>
+<head>
+<title>Informations compl&eacute;mentaires</title>
+<style type="text/css">
+table, th, td {border-bottom: thin solid black;}
+</style>
+</head>
+<body>
+<h3>Informations compl&eacute;mentaires</h3>
+<p>L'erreur d'index est fix&eacute;e &agrave; 0 par d&eacute;faut. Il n'est pas possible de mesurer l'erreur d'index avec ce sextant-stadim&egrave;tre ; elle peut donc servir &agrave; simuler des erreurs de mesure. Il existe 3 fa&ccedil;ons de le faire, en modifiant TWoS_Parts/SH5NewSextant/data/Scripts/Menu/Page layout.py (vers la ligne 55) :
+Une erreur d'index constante se r&egrave;gle avec INDEXERRORTYPE=0. La variable indexerror contient l'erreur d'index constante souhait&eacute;e.
+Une erreur d'index al&eacute;atoire s'obtient en r&eacute;glant INDEXERRORTYPE=1 et en donnant &agrave; RANDOMINDEXERROR une amplitude maximale, 
+par exemple RANDOMINDEXERROR=2.0 donne des erreurs d'index al&eacute;atoires comprises entre -2.0 et 2.0 minutes d'arc chaque fois qu'un nouvel objet est s&eacute;lectionn&eacute;.
+Un troisi&egrave;me type d'erreur d'index, qui d&eacute;pend de la vitesse du U-boot et de celle du vent, s'active en r&eacute;glant INDEXERRORTYPE=2. Il est exp&eacute;rimental (probablement pas r&eacute;aliste). Les erreurs d'index
+en fonction de la vitesse sont d&eacute;finies dans la fonction refractionAndParallaxAndDip, en bas du script.</p>
+<p>Ajout de la d&eacute;pression de l'horizon, de la r&eacute;fraction et de la parallaxe</p>
+<p>La hauteur de l'&oelig;il est fix&eacute;e &agrave; 10.0-profondeur.</p>
+<p>Ajout au sextant du temps universel (UT) et de la date (&agrave; Greenwich au moment de l'observation).</p>
+<p>Suppression de l'information de rel&egrave;vement</p>
+<p>Mesure horizontale limit&eacute;e &agrave; 120 degr&eacute;s au plus du point de r&eacute;f&eacute;rence</p>
+<p>Ajout d'un almanach nautique compact pour 1939-1945 et d'une vid&eacute;o montrant comment utiliser le mod.</p>
+<p> Ajout de Polaris comme &eacute;toile n&deg; 58. Ajout &eacute;galement des tables de Polaris pour l'almanach nautique (remarque : on soustrait 2 degr&eacute;s au lieu de 1 dans la formule)</p>
+<p>Remarque : dans le jeu, certains objets du ciel, pris au hasard, sont l&eacute;g&egrave;rement d&eacute;cal&eacute;s. Pour la Lune, le Soleil et les &eacute;toiles de navigation, l'&eacute;cart est de quelques minutes, mais quand
+cela arrive &agrave; Polaris, il peut atteindre plusieurs heures en raison de sa proximit&eacute; du p&ocirc;le. Vous pouvez quand m&ecirc;me utiliser les tables de Polaris avec la solution calcul&eacute;e, mais n'utilisez PAS 
+Polaris pour estimer l'UT actuel du jeu.</p>
+<p>Ajout dans le tableau noir des heures de lever et de coucher du Soleil et de la Lune pour 3 dates cons&eacute;cutives (veille/jour m&ecirc;me/lendemain selon l'horloge GMT du navire)</br>
+Remarque : les heures tiennent compte du diam&egrave;tre plus grand du Soleil et de la Lune dans le jeu</p>
+<p>Ajout d'une table de hauteur et d'azimut</p>
+<p>Ajout de tables de conversion, d'une table de logarithmes et d'une table de cosinus pour utiliser l'almanach nautique compact sans calculatrice</p>
+<h3>Ajout de l'almanach nautique au tableau noir d'Otto.</h3>
+<p>Syntaxe : na obj yymmdd hh:mm:ss</p>
+<p> obj : -2=Aries (point vernal), -1=Lune, 0=Soleil, 1-57=&eacute;toiles de navigation, 58=Polaris</p>
+<p>Exemple : nous voulons conna&icirc;tre les donn&eacute;es de l'almanach nautique pour la Lune le 1941-08-31 &agrave; 23:14:52 UT</p>
+<p>&Eacute;tape 1 : ouvrez le tableau noir</p>
+<p><img src="images/4.png"/></p>
+<p>&Eacute;tape 2 : cliquez sur la craie &agrave; droite</p>
+<p><img src="images/5.png"/></p>
+<p>&Eacute;tape 3 : tapez "na -1 410831 23:14:52", o&ugrave; -1 d&eacute;signe la Lune.</p>
+<p><img src="images/6.png"/></p>
+<p>&Eacute;tape 4 : cliquez sur Accept, en bas &agrave; droite, et vous obtenez :</p>
+<p><img src="images/7.png"/></p></p>
+<h3>Objets du sextant</h3>
+<p>
+<table>
+<thead><tr><th>Nom</th><th>Num&eacute;ro</th></tr></thead>
+<tbody>
+<tr><td>Soleil</td><td>0</td></tr>
+<tr><td>Lune</td><td>-1</td></tr>
+</tbody>
+</table>
+</p>
+<p>Voici les &eacute;toiles de navigation (on les trouve aussi dans l'almanach nautique) :</p>
+<p>
+<table>
+<thead><tr><th>Nom</th><th>Num&eacute;ro</th></tr></thead>
+<tbody>
+<tr><td>	Acamar	</td><td>	7	</td></tr>
+<tr><td>	Achernar	</td><td>	5	</td></tr>
+<tr><td>	Acrux	</td><td>	30	</td></tr>
+<tr><td>	Adhara	</td><td>	19	</td></tr>
+<tr><td>	Aldebaran	</td><td>	10	</td></tr>
+<tr><td>	Alioth	</td><td>	32	</td></tr>
+<tr><td>	Alkaid	</td><td>	34	</td></tr>
+<tr><td>	Al Na'ir	</td><td>	55	</td></tr>
+<tr><td>	Alnilam	</td><td>	15	</td></tr>
+<tr><td>	Alphard	</td><td>	25	</td></tr>
+<tr><td>	Alphecca	</td><td>	41	</td></tr>
+<tr><td>	Alpheratz	</td><td>	1	</td></tr>
+<tr><td>	Altair	</td><td>	51	</td></tr>
+<tr><td>	Ankaa	</td><td>	2	</td></tr>
+<tr><td>	Antares	</td><td>	42	</td></tr>
+<tr><td>	Arcturus	</td><td>	37	</td></tr>
+<tr><td>	Atria	</td><td>	43	</td></tr>
+<tr><td>	Avior	</td><td>	22	</td></tr>
+<tr><td>	Bellatrix	</td><td>	13	</td></tr>
+<tr><td>	Betelgeuse	</td><td>	16	</td></tr>
+<tr><td>	Canopus	</td><td>	17	</td></tr>
+<tr><td>	Capella	</td><td>	12	</td></tr>
+<tr><td>	Deneb	</td><td>	53	</td></tr>
+<tr><td>	Denebola	</td><td>	28	</td></tr>
+<tr><td>	Diphda	</td><td>	4	</td></tr>
+<tr><td>	Dubhe	</td><td>	27	</td></tr>
+<tr><td>	Elnath	</td><td>	14	</td></tr>
+<tr><td>	Eltanin	</td><td>	47	</td></tr>
+<tr><td>	Enif	</td><td>	54	</td></tr>
+<tr><td>	Fomalhaut	</td><td>	56	</td></tr>
+<tr><td>	Gacrux	</td><td>	31	</td></tr>
+<tr><td>	Gienah	</td><td>	29	</td></tr>
+<tr><td>	Hadar	</td><td>	35	</td></tr>
+<tr><td>	Hamal	</td><td>	6	</td></tr>
+<tr><td>	Kaus Australis	</td><td>	48	</td></tr>
+<tr><td>	Kochab	</td><td>	40	</td></tr>
+<tr><td>	Markab	</td><td>	57	</td></tr>
+<tr><td>	Menkar	</td><td>	8	</td></tr>
+<tr><td>	Menkent	</td><td>	36	</td></tr>
+<tr><td>	Miaplacidus	</td><td>	24	</td></tr>
+<tr><td>	Mirfak	</td><td>	9	</td></tr>
+<tr><td>	Nunki	</td><td>	50	</td></tr>
+<tr><td>	Peacock	</td><td>	52	</td></tr>
+<tr><td>	Polaris	</td><td>	58	</td></tr>
+<tr><td>	Pollux	</td><td>	21	</td></tr>
+<tr><td>	Procyon	</td><td>	20	</td></tr>
+<tr><td>	Rasalhague	</td><td>	46	</td></tr>
+<tr><td>	Regulus	</td><td>	26	</td></tr>
+<tr><td>	Rigel	</td><td>	11	</td></tr>
+<tr><td>	Rigil Kentaurus	</td><td>	38	</td></tr>
+<tr><td>	Sabik	</td><td>	44	</td></tr>
+<tr><td>	Schedar	</td><td>	3	</td></tr>
+<tr><td>	Shaula	</td><td>	45	</td></tr>
+<tr><td>	Sirius	</td><td>	18	</td></tr>
+<tr><td>	Spica	</td><td>	33	</td></tr>
+<tr><td>	Suhail	</td><td>	23	</td></tr>
+<tr><td>	Vega	</td><td>	49	</td></tr>
+<tr><td>	Zubenelgenubi	</td><td>	39	</td></tr>
+</tbody>
+</table>
+</p>
+</body>
+</html>

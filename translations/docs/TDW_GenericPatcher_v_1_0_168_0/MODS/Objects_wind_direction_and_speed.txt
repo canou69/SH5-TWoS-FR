@@ -1,0 +1,3 @@
+Pour que des objets (comme les drapeaux) soient affectés par le vent, leur nom doit contenir _FLG ET un contrôleur GlobalWind doit leur être attaché
+
+J'ai inclus une mission de test pour tester le patch. La mission de test inclut aussi le fichier flags.dat D'ORIGINE de SH5, avec les contrôleurs GlobalWind attachés aux drapeaux britanniques. Voir le Files= du patch pour cette mission de test

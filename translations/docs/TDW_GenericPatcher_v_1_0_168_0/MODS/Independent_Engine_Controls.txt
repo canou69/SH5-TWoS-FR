@@ -1,0 +1,13 @@
+Ce patch ajoute 3 nouvelles commandes au jeu :
+
+Both_engines_for_speed
+Port_engine_only
+Stbd_engine_only
+
+Ces commandes ne peuvent être utilisées que par script :
+
+Game.SubmarineCommands.ExecuteCommand()
+
+par exemple :
+
+Game.SubmarineCommands.ExecuteCommand( "Port_engine_only" )

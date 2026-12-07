@@ -1,0 +1,12 @@
+- les entrées sont affichées sous forme d'une heure suivie du texte de l'entrée, sous une date donnée (arborescence) 
+- cliquer sur une entrée la sélectionne et rend disponibles les commandes du menu 'Entries'
+- cliquer sur la date (sommet de l'arborescence) la sélectionne et rend disponible la commande de menu 'Entries-->Add'
+- pour ajouter une nouvelle entrée, sélectionnez l'endroit où elle doit apparaître. Elle apparaîtra SOUS l'élément sélectionné. Veillez à indiquer l'heure et le texte de la nouvelle entrée
+- pour modifier une entrée, cliquez dessus pour la sélectionner, puis cliquez sur 'Entries-->Edit'
+- pour supprimer une entrée, cliquez dessus pour la sélectionner, puis cliquez sur 'Entries-->Delete'
+- cliquer sur 'Entries-->Delete' exécute la commande sans demander de confirmation. La modification ne devient définitive qu'une fois le fichier enregistré ('File-->Save')
+- File-->Close ferme immédiatement le fichier sans enregistrer les modifications
+- File-->New permet de créer un nouveau journal de bord vierge. Lorsque vous cliquez sur cet élément de menu, une boîte de dialogue s'ouvre pour indiquer le nom et l'emplacement du nouveau fichier de journal de bord. Cliquer sur le bouton 'Save' de cette boîte de dialogue ne crée pas le nouveau journal : il est seulement réservé. Pour créer le nouveau journal, vous devez ensuite choisir File-->Save.
+- une fois toutes les modifications terminées, veillez à enregistrer le fichier ('File-->Save' ou 'File-->Save as')
+- 'File-->Save as' permet d'indiquer un autre nom pour le journal à enregistrer
+- Sous chaque entrée se trouvent deux sous-nœuds. Un double-clic sur ces sous-nœuds permet de basculer chacun entre activé et désactivé

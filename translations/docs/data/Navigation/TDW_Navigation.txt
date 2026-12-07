@@ -1,0 +1,81 @@
+; Modifié par TheDarkWraith pour NewUIs_TDC_7_4_0
+; Modifié le 5/19/2013 @ 1730
+
+
+Les données de point de route contiennent les éléments suivants :
+ - paramètre 1 - distance x (en mètres - nombres entiers uniquement ! Peut être +-)
+ - paramètre 2 - distance y (en mètres - nombres entiers uniquement ! Peut être +-)
+ - paramètre 3 - s'agit-il de distances relatives ? valeur < 1 signifie False (faux), valeur >= 1 signifie True (vrai)
+ - paramètre 4 - niveau de compression du temps (puissances de 2 uniquement ! Valeurs positives uniquement, sauf 9999 pour utiliser le niveau de compression actuel)
+ - paramètre 5 - profondeur (valeurs entières positives uniquement ! Indiquez 0 pour la surface et 9999 pour utiliser la profondeur actuelle)
+ - paramètre 6 - vitesse (valeur décimale (float) - peut être +- ; indiquez 9999 pour utiliser la vitesse actuelle)
+ - paramètre 7 - utiliser la navigation de précision. valeur < 1 signifie False (faux), valeur >= 1 signifie True (vrai) (vérifie si l'erreur d'angle dépasse 2 degrés et, si c'est le cas, ordonne un changement de cap correctif)
+ - paramètre 8 - le message à afficher dans la boîte de messages avec le point de route (indiquez None pour aucun message)
+ le paramètre suivant est facultatif. Lorsqu'il est défini, il remplace pour ce point de route les réglages globaux de zone tampon définis dans [BUFFERZONE]
+ - paramètre 9 - remplace les réglages de zone tampon pour ce point de route. Les paramètres sont les mêmes que pour la zone tampon, mais séparés par | au lieu de , et encadrés par []. Par ex. : [1000|0|2|3|500|3|2|1]
+
+Exemple :
+
+; le titre tient sur une seule ligne !
+[TITLE]
+your title here...
+[TITLE_END]
+
+[DESCRIPTION]
+TDW testing navigation using absolute waypoints
+Testing...
+[DESCRIPTION_END]
+
+; la précondition indique le point de route et la distance de ce point à laquelle vous devez vous trouver pour pouvoir exécuter le script de navigation
+; a,b,c où a = distance x en mètres depuis l'origine du jeu, b = distance y en mètres depuis l'origine du jeu, c = rayon maximal autour de ce point de route (indiquez 0 pour aucune précondition)
+[PRECONDITION]
+0,0,0
+[PRECONDITION_END]
+
+; cet en-tête est facultatif (il n'a pas besoin d'être présent ni défini)
+; waypoint_resume définit la distance maximale (en mètres) entre la position actuelle du sous-marin et un point de route pour que celui-ci soit considéré comme point de départ (selon ce qui suit) :
+; Si aucune précondition n'est définie :
+; si le script de navigation est arrêté et que waypoint_resume > 0, alors au redémarrage du script, celui-ci parcourra tous les points de route définis et calculera la distance
+; entre chacun d'eux et la position actuelle du sous-marin. Si cette distance calculée <= waypoint_resume et qu'il s'agit de la plus petite distance calculée, la navigation
+; reprendra vers ce point de route.
+; Si une précondition est définie :
+; si la distance entre le sous-marin et la précondition <= rayon maximal de la précondition, la navigation commencera par un cap vers la précondition. Si la distance entre le sous-marin et la
+; précondition > rayon maximal de la précondition :
+; si waypoint_resume == 0, la navigation depuis le fichier est annulée
+; si waypoint_resume > 0, le script parcourra tous les points de route définis et calculera la distance entre chacun d'eux et la position actuelle du sous-marin. Si cette
+; distance calculée <= waypoint_resume et qu'il s'agit de la plus petite distance calculée, la navigation commencera vers ce point de route.
+[WAYPOINT_RESUME]
+500
+[WAYPOINT_RESUME_END]
+
+; cet en-tête est facultatif (il n'a pas besoin d'être présent ni défini)
+; définit les zones tampons (rayons) qui doivent rester libres de toute autre unité autour du sous-marin. Si une unité pénètre dans ces zones tampons, la navigation automatique pourra :
+; param 1 = zone tampon (rayon) en mètres autour du sous-marin pour laquelle un message d'avertissement est émis lorsqu'une unité y pénètre. Indiquez 0 pour désactiver cette zone tampon
+; param 2 = lorsqu'une unité entre dans la zone tampon : si 1, annule la navigation automatique. Si 2, met en pause la navigation automatique (pause du script). Si 3, suspend la navigation automatique (une fois suspendue, elle fait tout ce qu'elle fait normalement, sauf donner des ordres de cap). Indiquez 0 pour désactiver
+; param 3 = lorsqu'une unité entre dans la zone tampon : si 1, met le jeu en pause. Si 2, règle la compression du temps sur 1. Indiquez 0 pour désactiver
+; param 4 = lorsqu'une unité entre dans la zone tampon : règle la nouvelle vitesse du sous-marin (en nœuds). Indiquez 9999 pour garder la vitesse actuelle. Indiquez 0 pour Machines stop.
+; param 5 = zone tampon (rayon) en mètres autour du sous-marin pour laquelle ce qui suit s'applique. Indiquez 0 pour désactiver cette zone tampon
+; param 6 = lorsqu'une unité entre dans la zone tampon : si 1, annule la navigation automatique. Si 2, met en pause la navigation automatique (pause du script). Si 3, suspend la navigation automatique (une fois suspendue, elle fait tout ce qu'elle fait normalement, sauf donner des ordres de cap). Indiquez 0 pour désactiver
+; param 7 = lorsqu'une unité entre dans la zone tampon : si 1, met le jeu en pause. Si 2, règle la compression du temps sur 1. Indiquez 0 pour désactiver
+; param 8 = lorsqu'une unité entre dans la zone tampon : règle la nouvelle vitesse du sous-marin (en nœuds). Indiquez 9999 pour garder la vitesse actuelle. Indiquez 0 pour Machines stop.
+[BUFFERZONE]
+1000,0,2,3,500,3,2,1
+[BUFFERZONE_END]
+
+; cet en-tête est facultatif (il n'a pas besoin d'être présent ni défini). S'il est absent ou non défini, les valeurs par défaut 50,100 seront utilisées
+; définit le rayon autour d'un point de route à partir duquel le point de route suivant est ordonné
+; les valeurs sont : navigation de précision, navigation sans précision
+[WAYPOINTRADIUS]
+50,100
+[WAYPOINTRADIUS_END]
+
+3039731,9004347,-1,1,5,2,-1,None
+
+Le texte situé entre les en-têtes DESCRIPTION sera affiché chaque fois que l'utilisateur activera ce script de navigation. L'exemple ci-dessus définit un point de route absolu (paramètre 3 = -1) de coordonnées x,y 3039731, 9004347. La compression du temps sera réglée sur 1 (paramètre 4 = 1), la profondeur sur 5 (si sous le pont - paramètre 5 = 5) et la vitesse sur 2 (paramètre 6 = 2 ). La navigation de précision ne sera pas utilisée. Aucun message ne sera affiché dans la boîte de messages. Les réglages globaux de zone tampon seront utilisés
+
+
+Exemple 2 :
+
+0,-2000,1,2,20,8,1,None,[1000|0|2|3|500|3|2|1]
+
+l'exemple ci-dessus définit un point de route relatif (paramètre 3 = 1) de coordonnées x,y 0, -2000. La compression du temps sera réglée sur 2 (paramètre 4 = 2), la profondeur sur 20 (si sous le pont - paramètre 5 = 20) et la vitesse sur 8 (paramètre 6 = 8 ). La navigation de précision sera utilisée. Aucun message ne sera affiché dans la boîte de messages. Les réglages globaux de zone tampon seront remplacés.

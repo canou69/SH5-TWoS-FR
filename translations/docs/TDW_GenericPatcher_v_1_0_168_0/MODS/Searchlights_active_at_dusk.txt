@@ -1,0 +1,10 @@
+Comment changer le moment où les projecteurs s'allument :
+
+Trouvez ceci dans le fichier \Patches\SH5\TDW_SHSim_Patch.S5P (vous pouvez l'ouvrir avec le Bloc-notes) :
+
+; +0x0 = nighttime value for searchlights active - 0.4
+Code3=0x40,CDCCCC3E
+
+Réglez la valeur après 0x40, sur la quantité de lumière à partir de laquelle vous voulez que les projecteurs s'allument
+
+REMARQUE : la valeur doit être positive ! Si vous essayez d'utiliser un nombre négatif, le jeu l'ignorera.

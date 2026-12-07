@@ -1,0 +1,23 @@
+Comment changer le moment où le jeu considère qu'il fait nuit pour les capteurs :
+
+Trouvez ceci dans le fichier \Patches\SH5\TDW_SHSim_Patch.S5P (vous pouvez l'ouvrir avec le Bloc-notes) :
+
+[UPDATE 4]
+Name=Amount of available light that determines when it's nighttime in the game for sensors
+UniqueName=games_nighttime_value_for_sensors
+Pictures=
+Notes=
+Offset=0xA5B1C
+Length=0x4
+; as designed value for the game is 0.283 (60E5903E)
+OldValue=60E5903E
+NewValue=60E5903E
+Prompt=0
+Verify=0
+ShowInUpdates=1
+Editable=1
+[ENDUPDATE 4]
+
+Réglez NewValue= sur la valeur que vous voulez.
+
+REMARQUE : la valeur doit être positive !

@@ -1,0 +1,161 @@
+Comment obtenir les dégâts des moteurs diesel :
+
+pointeur vers Page Subsystems (MenuID 0x3E000000) :
++0x430 (décalage ajouté au pointeur ci-dessus) :
+	+0x18 = un pointeur (DWORD)
+	+0x20 = un pointeur (DWORD)
+	********** +0x18 et +0x20 ne peuvent pas être égaux ! ***********
+		+0x18 = pointeur vers le début des structures SampleFunctionalSubsystem - chaque structure fait 0xC octets (DWORD)
+			+0x4 = pointeur vers l'objet SampleFunctionalSubsysem (DWORD)
+				+0x360 = pointeur vers quelque chose - ne peut pas être nul ! (DWORD)
+					+0x0 = pointeur vers la table des fonctions (DWORD)
+						+0x4 = doit valoir 0x5C30AD ! (DWORD)
+					+0x4 = pointeur vers l'objet CUnitEquipmentSlot (DWORD)
+						+0x8 = ? (DWORD)
+							+0x4 = nom de l'emplacement d'équipement (par ex. EqSlotDEPort). Trouvé dans \data\cfg\UPCInitial\ActiveUserPlayerUnits.upc
+						+0x14 = ? (DWORD)
+							+0x8 = pointeur vers la liste des pointeurs vers les éléments (DWORD)
+								+0x0 = pointeur vers le premier élément (DWORD) - ne peut pas être nul !
+									+0xC4 = niveau de dégâts actuel - valeur flottante (DWORD)
+								+0x4 = pointeur vers le deuxième élément, etc. (DWORD)
+							+0x14 = nombre d'éléments (DWORD)
+						+0x20 = ? (DWORD)
+							+0x4 = pointeur vers une chaîne (par ex. PORT DIESEL ENGINE)
+						+0x24 = ? (DWORD)
+		+0x24 = nombre max. d'éléments (DWORD)
+	+0x2C = une valeur d'octet (DWORD)
+
+
+Page Subsystems contient les 4 éléments suivants (dans l'ordre où ils sont trouvés) :
+PORT DIESEL ENGINE
+STARBOARD DIESEL ENGINE
+COMPRESSOR
+AFT BATTERY
+
+
+Fonctions importantes (SH5) :
+$+64150   /$  55            PUSH EBP                                                     ; (Iterate_Over_MenuPage+0x430s_Equipment_Items_And_Update) sauvegarde EBP sur la pile
+$+11DFF0  /$  55            PUSH EBP                                                     ; (Update_All_Menu_Items_And_Check_Any_Keys_Pressed_And_?) sauvegarde EBP sur la pile
+
+
+
+EBX contient le pointeur vers MenuPage + 0x430 (c.-à-d. Page Subsystems)
+CPU Disasm
+Address   Hex dump          Command                                                      Comments
+0110516B  |.  33C9          XOR ECX,ECX                                                  ; met ECX à zéro
+0110516D  |.  3948 24       CMP DWORD PTR DS:[EAX+24],ECX                                ; compare le nombre max. d'éléments à 0
+01105170  |.  894C24 14     MOV DWORD PTR SS:[ESP+14],ECX                                ; charge 0 dans le compteur
+01105174  |.- 7E 51         JLE SHORT sh5.011051C7                                       ; saut si inférieur ou égal à 0
+01105176  |.  894C24 10     MOV DWORD PTR SS:[ESP+10],ECX                                ; charge 0 dans compteur2
+
+début de l'itération :
+
+Address   Hex dump          Command                                                      Comments
+0110517A  |>  8B43 20       MOV EAX,DWORD PTR DS:[EBX+20]                                ; charge un pointeur dans EAX
+0110517D  |.  8B70 18       MOV ESI,DWORD PTR DS:[EAX+18]                                ; charge le pointeur vers le début des structures SampleFunctionalSubsystems (chacune fait 0xC octets)
+01105180  |.  037424 10     ADD ESI,DWORD PTR SS:[ESP+10]                                ; ajoute compteur2 à ESI
+01105184  |.  8B4E 04       MOV ECX,DWORD PTR DS:[ESI+4]                                 ; charge le pointeur vers SampleFunctionalSubsystem dans ECX
+01105187  |.  83B9 60030000 CMP DWORD PTR DS:[ECX+360],0                                 ; teste si le pointeur est nul
+0110518E  |.- 74 21         JE SHORT sh5.011051B1                                        ; saut si pointeur nul
+01105190  |.  8BD1          MOV EDX,ECX                                                  ; charge le pointeur vers SampleFunctionalSubsytem dans EDX
+01105192  |.  8B8A 60030000 MOV ECX,DWORD PTR DS:[EDX+360]                               ; charge un pointeur dans ECX
+01105198  |.  8B01          MOV EAX,DWORD PTR DS:[ECX]                                   ; charge le pointeur vers la table des fonctions dans EAX
+0110519A  |.  8B50 08       MOV EDX,DWORD PTR DS:[EAX+8]                                 ; charge le pointeur vers la fonction dans EDX
+0110519D  |.  68 AD305C00   PUSH 5C30AD                                                  ; sauvegarde 0x5C30AD sur la pile
+011051A2  |.  FFD2          CALL EDX                                                     ; appelle la fonction
+011051A4  |.  84C0          TEST AL,AL                                                   ; teste si la valeur de retour vaut 0
+011051A6  |.- 74 09         JE SHORT sh5.011051B1                                        ; saut si égal à 0
+011051A8  |.  8B7E 04       MOV EDI,DWORD PTR DS:[ESI+4]                                 ; charge le pointeur vers SampleFunctionalSubsystem dans EDI
+01104DF9  |.  8B87 60030000 MOV EAX,DWORD PTR DS:[EDI+360]                               ; charge un pointeur dans EAX
+01104E07  |.  53            PUSH EBX                                                     ; sauvegarde EBX sur la pile
+01104E08  |.  8B5D 08       MOV EBX,DWORD PTR SS:[EBP+8]                                 ; charge le pointeur vers la page de menu + 0x430 dans EBX
+01104E0B  |.  56            PUSH ESI                                                     ; sauvegarde ESI sur la pile
+01104E0C  |.  8B70 04       MOV ESI,DWORD PTR DS:[EAX+4]                                 ; charge le pointeur vers l'objet CUnitEquipmentSlot dans ESI
+01104E3E  |.  85F6          TEST ESI,ESI                                                 ; teste si le pointeur vers l'objet CUnitEquipmentSlot est nul
+01104E40  |.- 0F84 FB010000 JE sh5.01105041                                              ; saut si pointeur nul
+01104E46  |.  8B16          MOV EDX,DWORD PTR DS:[ESI]                                   ; charge le pointeur de CUnitEquipmentSlot vers sa table des fonctions dans EDX
+01104E48  |.  8B42 14       MOV EAX,DWORD PTR DS:[EDX+14]                                ; charge le pointeur vers la fonction dans EAX
+01104E4B  |.  6A 1D         PUSH 1D                                                      ; sauvegarde 0x1D sur la pile
+01104E4D  |.  8BCE          MOV ECX,ESI                                                  ; charge le pointeur vers CUnitEquipmentSlot dans ECX
+01104E4F  |.  FFD0          CALL EAX                                                     ; appelle Compares_Value_Passed_To_0x1D_Returns_In_AL
+01104E51  |.  8BCE          MOV ECX,ESI                                                  ; charge le pointeur vers CUnitEquipmentSlot dans ECX
+01104E53  |.  84C0          TEST AL,AL                                                   ; teste si la valeur de retour indique une différence
+01104E55  |.- 0F84 B1000000 JE sh5.01104F0C                                              ; saut si les valeurs sont différentes
+
+
+Comment obtenir le niveau de dégâts actuel par un appel de fonction :
+01104E68  |.  8B16          MOV EDX,DWORD PTR DS:[ESI]                                   ; charge le pointeur de CUnitEquipmentSlot vers sa table des fonctions dans EDX
+01104E6A  |.  8B42 40       MOV EAX,DWORD PTR DS:[EDX+40]                                ; charge le pointeur vers la fonction dans EAX
+01104E6D  |.  8BCE          MOV ECX,ESI                                                  ; charge le pointeur vers CUnitEquipmentSlot dans ECX
+01104E6F  |.  FFD0          CALL EAX                                                     ; appelle la fonction qui renvoie le niveau de dégâts actuel dans ST0
+01104E71  |.  D9E8          FLD1                                                         ; charge 1.0 au sommet de la pile flottante
+01104E73  |.  DEE1          FSUBRP ST(1),ST                                              ; soustrait ST1 (niveau de dégâts actuel) de ST0 (1.0), stocke le résultat dans ST1 et dépile le sommet de la pile flottante
+01104E75  |.  83EC 08       SUB ESP,8                                                    ; crée des variables temporaires
+01104E78  |.  D95C24 24     FSTP DWORD PTR SS:[ESP+24]                                   ; sauvegarde le sommet de la pile flottante (santé restante) dans une variable de pile et dépile le sommet de la pile flottante
+
+Comment obtenir le niveau de dégâts actuel sans appel de fonction :
+CPU Disasm
+Address   Hex dump          Command                                                      Comments
+013644D0  /.  55            PUSH EBP                                                     ; sauvegarde EBP sur la pile
+013644D1  |.  8BEC          MOV EBP,ESP                                                  ; crée le cadre de pile
+013644D3  |.  83EC 0C       SUB ESP,0C                                                   ; crée des variables temporaires
+013644D6  |.  894D F4       MOV DWORD PTR SS:[EBP-0C],ECX                                ; sauvegarde le pointeur vers CUnitEquipmentSlot dans une variable de pile
+013644D9  |.  8B45 F4       MOV EAX,DWORD PTR SS:[EBP-0C]                                ; charge le pointeur vers CUnitEquipmentSlot dans EAX
+013644DC  |.  E8 3F97E3FF   CALL sh5.Loads_Pointer_Into_EAX_From_[[[EAX + 14] + 8]]      ; [sh5.Loads_Pointer_Into_EAX_From_[[[EAX + 14] + 8]]
+
+CPU Disasm
+Address   Hex dump          Command                                                      Comments
+0119DC20  /$  8B40 14       MOV EAX,DWORD PTR DS:[EAX+14]                                ; (Loads_Pointer_Into_EAX_From_[[[EAX + 14] + 8]]) Charge un pointeur dans EAX - EAX contient le pointeur vers CUnitEquipmentSlot
+0119DC23  |.  85C0          TEST EAX,EAX                                                 ; Teste si EAX est un pointeur nul
+0119DC25  |.- 74 0C         JE SHORT sh5.0119DC33                                        ; saut si pointeur nul
+0119DC27  |.  8378 14 01    CMP DWORD PTR DS:[EAX+14],1                                  ; compare le nombre d'éléments à 1
+0119DC2B  |.- 75 06         JNE SHORT sh5.0119DC33                                       ; saut si différent de 1
+0119DC2D  |.  8B48 08       MOV ECX,DWORD PTR DS:[EAX+8]                                 ; charge le pointeur vers la liste des pointeurs vers les éléments dans ECX
+0119DC30  |.  8B01          MOV EAX,DWORD PTR DS:[ECX]                                   ; charge le pointeur vers le premier élément dans EAX
+0119DC32  |.  C3            RETN                                                         ; retourne à l'appelant
+0119DC33  |>  33C0          XOR EAX,EAX                                                  ; met EAX à zéro
+0119DC35  \.  C3            RETN                                                         ; retourne à l'appelant
+
+013644E1  |.  8945 FC       MOV DWORD PTR SS:[EBP-4],EAX                                 ; sauvegarde le pointeur vers le premier élément dans une variable de pile
+013644E4  |.  837D FC 00    CMP DWORD PTR SS:[EBP-4],0                                   ; teste si le pointeur vers le premier élément est nul
+013644E8  |.- 75 06         JNE SHORT sh5.013644F0                                       ; saut si le pointeur n'est pas nul
+013644EA  |.  D9EE          FLDZ                                                         ; charge 0.0 au sommet de la pile flottante
+013644EC  |.- EB 15         JMP SHORT sh5.01364503                                       ; saut
+013644EE  |.- EB 13         JMP SHORT sh5.01364503                                       ; saut
+013644F0  |>  8B45 FC       MOV EAX,DWORD PTR SS:[EBP-4]                                 ; charge le pointeur vers le premier élément dans EAX
+013644F3  |.  8945 F8       MOV DWORD PTR SS:[EBP-8],EAX                                 ; sauvegarde le pointeur vers le premier élément dans une variable de pile
+013644F6  |.  8B4D F8       MOV ECX,DWORD PTR SS:[EBP-8]                                 ; charge le pointeur vers le premier élément dans ECX
+013644F9  |.  8B11          MOV EDX,DWORD PTR DS:[ECX]                                   ; charge le pointeur du premier élément vers sa table des fonctions dans EDX
+013644FB  |.  8B4D F8       MOV ECX,DWORD PTR SS:[EBP-8]                                 ; charge le pointeur vers le premier élément dans ECX
+013644FE  |.  8B42 40       MOV EAX,DWORD PTR DS:[EDX+40]                                ; charge le pointeur vers la fonction Get_Current_Damage_Amount_Returns_In_ST0 dans EAX
+01364501  |.  FFD0          CALL EAX                                                     ; appelle Get_Current_Damage_Amount_Returns_In_ST0
+
+CPU Disasm
+Address   Hex dump          Command                                                      Comments
+013255A0  /.  55            PUSH EBP                                                     ; (Get_Current_Damage_Amount_Returns_In_ST0) Sauvegarde EBP sur la pile
+013255A1  |.  8BEC          MOV EBP,ESP                                                  ; crée le cadre de pile
+013255A3  |.  51            PUSH ECX                                                     ; sauvegarde ECX sur la pile
+013255A4  |.  894D FC       MOV DWORD PTR SS:[EBP-4],ECX                                 ; charge le pointeur vers le premier élément dans une variable de pile
+013255A7  |.  8B45 FC       MOV EAX,DWORD PTR SS:[EBP-4]                                 ; charge le pointeur vers le premier élément dans EAX
+013255AA  |.  D980 C4000000 FLD DWORD PTR DS:[EAX+0C4]                                   ; charge le niveau de dégâts actuel au sommet de la pile flottante
+013255B0  |.  8BE5          MOV ESP,EBP                                                  ; détruit le cadre de pile
+013255B2  |.  5D            POP EBP                                                      ; restaure EBP
+013255B3  \.  C3            RETN                                                         ; retourne à l'appelant
+
+01364503  |>  8BE5          MOV ESP,EBP                                                  ; détruit le cadre de pile
+01364505  |.  5D            POP EBP                                                      ; restaure EBP
+
+
+CPU Disasm
+Address   Hex dump          Command                                                      Comments
+011051B1  |>  8B4424 14     |MOV EAX,DWORD PTR SS:[ESP+14]                               ; charge le compteur dans EAX
+011051B5  |.  8B4B 20       |MOV ECX,DWORD PTR DS:[EBX+20]                               ; charge un pointeur dans ECX
+011051B8  |.  834424 10 0C  |ADD DWORD PTR SS:[ESP+10],0C                                ; ajoute 0xC à compteur2
+011051BD  |.  40            |INC EAX                                                     ; incrémente le compteur
+011051BE  |.  3B41 24       |CMP EAX,DWORD PTR DS:[ECX+24]                               ; compare le compteur au nombre max. d'éléments
+011051C1  |.  894424 14     |MOV DWORD PTR SS:[ESP+14],EAX                               ; sauvegarde le compteur dans une variable de pile
+011051C5  |.- 7C B3         \JL SHORT sh5.0110517A                                       ; saut si inférieur
+
+
+
+

@@ -1,0 +1,20 @@
+Les chaînes suivantes doivent être ajoutées au fichier menu.txt :
+
+; manual diveplane control patch
+11200=Automatic control of fore diveplanes
+11201=Manual control of fore diveplanes
+11202=Automatic control of aft diveplanes
+11203=Manual control of aft diveplanes
+11204=Set fore diveplanes to %d degrees
+11205=Set aft diveplanes to %d degrees
+
+Veillez aussi à régler MaxStrings sur une valeur > 11205
+
+
+Si vous utilisez mon mod UIs v7.5.0 ou ultérieur, elles sont déjà ajoutées
+
+
+
+Pour définir des cadrans permettant de régler les barres de plongée avant et arrière :
+- le cadran des barres de plongée avant DOIT s'appeler TDWForeDiveplaes
+- le cadran des barres de plongée arrière DOIT s'appeler TDWAftDiveplanes

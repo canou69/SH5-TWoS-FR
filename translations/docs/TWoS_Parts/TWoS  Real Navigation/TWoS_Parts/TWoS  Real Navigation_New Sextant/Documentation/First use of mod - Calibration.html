@@ -1,0 +1,27 @@
+<html>
+<head>
+<title>Premi&egrave;re utilisation du mod - &Eacute;talonnage</title>
+<style type="text/css">
+h1,h3 {text-align: center;}
+</style>
+</head>
+<body>
+<p>Avant tout : la vue stabilis&eacute;e doit &ecirc;tre activ&eacute;e pour utiliser ce mod. Dans le bunker, allez dans Options puis dans l'onglet JEU. D&eacute;cochez &laquo;&nbsp;Vue non stabilis&eacute;e&nbsp;&raquo; (No stabilize view) et enregistrez.</p>
+<p>Ce mod est pr&eacute;vu pour la campagne uniquement. Il peut aussi fonctionner avec certaines missions isol&eacute;es, mais pas toutes.</p>
+<h3>&Eacute;talonnage</h3>
+<p>Placez le dossier SH5NewSextant dans le dossier TWoS_Parts. V&eacute;rifiez que le mod est activ&eacute; (apr&egrave;s Real Navigation). Lancez le jeu. Ouvrez le sextant. ASSUREZ-VOUS QUE LE CHAMP Object DU SEXTANT EST VIDE, pour qu'aucune correction ne soit appliqu&eacute;e, et mesurez la hauteur du bord inf&eacute;rieur (LL, lower limb) et du bord sup&eacute;rieur (UL, upper limb) du Soleil.</p>
+<p> Calculez la diff&eacute;rence UL-LL en degr&eacute;s. Le mod utilise une diff&eacute;rence de 2.3333. </p>
+<p>Si votre valeur est nettement diff&eacute;rente, quittez le jeu, d&eacute;sactivez le mod et remplacez la valeur des lignes 53 et 54 (SEXTANTSUNDIAMETER et SEXTANTMOONDIAMETER, qui doivent &ecirc;tre identiques) par la valeur mesur&eacute;e.
+Elles se trouvent dans TWoS_Parts/SH5NewSextant/data/Scripts/Menu/Page layout.py</p>
+<p>Pour des heures de lever/coucher du Soleil et de la Lune correctes, modifiez aussi SEXTANTSUNDIAMETER et SEXTANTMOONDIAMETER dans TWoS_Parts/SH5NewSextant/data/Scripts/Menu/Page Chalkboard.py
+<h3>Exemple :</h3>
+<p><img src="images/1.jpg"/>Ici, on a LL=44&#0176;9.9&#39;=44+9.9/60=44.165 degr&eacute;s. Notez que le champ Object est vide.</p>
+<p><img src="images/2.jpg"/>Ici, on a UL=46&#0176;26.0&#39;=46+26.0/60=46.4333333 degr&eacute;s. Notez que le champ Object est vide.</p>
+<p>La diff&eacute;rence UL-LL=46.4333333-44.165=2.268333333 degr&eacute;s.</p>
+<p>Quittez le jeu et d&eacute;sactivez le mod. Modifiez SEXTANTSUNDIAMETER et SEXTANTMOONDIAMETER dans TWoS_Parts/SH5NewSextant/data/Scripts/Menu/Page layout.py :</p>
+<p><img src="images/3.jpg"/></p>
+<p>Pour des heures de lever/coucher du Soleil et de la Lune correctes, modifiez aussi SEXTANTSUNDIAMETER et SEXTANTMOONDIAMETER dans
+TWoS_Parts/SH5NewSextant/data/Scripts/Menu/Page Chalkboard.py
+<p>Enregistrez, activez le mod et relancez le jeu.</p>
+</body>
+</html>

@@ -1,0 +1,12 @@
+Comment modifier l'effet de la lumière disponible sur le capteur visuel, pour l'unité du joueur uniquement :
+
+Trouvez ceci dans le fichier \Patches\SH5\TDW_SHSim_Patch.S5P (vous pouvez l'ouvrir avec le Bloc-notes) :
+
+; +0x0 = the start of nighttime value for player's unit - 0.6
+; +0x4 = the nighttime multiplier addition for player's unit - 2.5
+Code5=0x50,9A99193F00002040
+
+Réglez les valeurs après 0x50, comme vous le souhaitez
+
+REMARQUE : la valeur +0x0 doit être positive ! Si vous essayez d'utiliser un nombre négatif, le jeu l'ignorera.
+REMARQUE 2 : +0x4 peut être positive ou négative.

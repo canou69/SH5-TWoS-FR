@@ -1,0 +1,2 @@
+Si vous utilisez un Windows russe et que les polices du jeu s'affichent mal :
+Copiez le dossier "data" ci-dessus et collez-le directement à la racine de votre dossier Silent Hunter 5, en remplaçant tous les fichiers.

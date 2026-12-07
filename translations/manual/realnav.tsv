@@ -1,0 +1,29 @@
+data/menu/menu.txt	[strings]3	The Wolves of Steel v2.2.27
+data/menu/menu.txt	[strings]1854	Portée 8/16/32 km
+data/menu/menu.txt	[strings]2312	O2 limité
+data/menu/menu.txt	[strings]3201	5h-9h
+data/menu/menu.txt	[strings]3202	9h-18h
+data/menu/menu.txt	[strings]3203	18h-22h
+data/menu/menu.txt	[strings]3204	22h-9h
+data/menu/menu.txt	[strings]4453	Distance d'affichage (LOD)
+data/menu/menu.txt	[strings]4708	Distance de la cible, %02.0f centaines !
+data/menu/menu.txt	[strings]4709	Distance de la cible, moins de cent !
+data/menu/menu.txt	[strings]4710	Distance de la cible, %02.0f mille !
+data/menu/menu.txt	[strings]4711	Distance de la cible, plus de dix mille !
+data/menu/menu.txt	[strings]4809	Contact radio le plus proche d'après la force du signal, au gisement relatif %03.0f degrés !
+data/menu/menu.txt	[strings]5518	Niveau de détail (LOD) des objets du terrain
+data/menu/menu.txt	[strings]5801	Active la simulation de la vitesse du son pour les sons 3D. Réduit quelque peu les performances.
+data/menu/menu.txt	[strings]6459	Fév
+data/menu/menu.txt	[strings]6461	Avr
+data/menu/menu.txt	[strings]6469	Déc
+data/menu/menu.txt	[strings]6573	XO : TDC auto INACTIF ! |1. Activez le TDC auto.
+data/menu/menu.txt	[strings]7613	Le mois de mai 1943, ou "Mai noir", marque un tournant dans la bataille de l'Atlantique. L'intervention de porte-avions d'escorte, d'avions longue portée et de navires d'escorte plus expérimentés a neutralisé tous les avantages tactiques des U-Boots. En l'espace d'un mois, plus de 40 U-Boots ont été coulés, ce qui a contraint l'amiral Dönitz à retirer ses unités de l'Atlantique Nord. Les U-Boots continueront à servir et attaquer les routes d'approvisionnement ennemies, mais sans guère espérer pouvoir l'emporter ni même rentrer à bon port. La bataille de l'Atlantique s'est soldée par une défaite.
+data/menu/menu.txt	[strings]7624	Vous comptez parmi les capitaines sous-mariniers les plus fameux de l'histoire , vous devenez un illustre amiral de l'OTAN. Au XXIe siècle, Ubisoft sollicite votre expertise et vos conseils pour créer Silent Hunter III.
+data/menu/menu.txt	[strings]7625	Vous avez survécu aux années de gloire de l'Ubootwaffe. La Seconde Guerre mondiale fait toujours rage, mais votre rôle touche à sa fin. Vous quittez l'active et retrouvez votre famille, fier d'avoir combattu dans les rangs de la Kriegsmarine.
+data/menu/menu.txt	[strings]8962	Mar
+data/menu/menu.txt	[strings]11020	En route vers la position n° 1
+data/menu/menu.txt	[strings]11021	En route vers la position n° 2
+data/menu/menu.txt	[strings]11022	En route vers la position n° 3
+data/menu/menu.txt	[strings]11023	En route vers la position n° 4
+data/menu/menu.txt	[strings]11024	En route vers la position n° 5
+data/menu/menu.txt	[strings]2051	Vous devez verrouiller un navire pour ouvrir le manuel de reconnaissance et l'identifier 

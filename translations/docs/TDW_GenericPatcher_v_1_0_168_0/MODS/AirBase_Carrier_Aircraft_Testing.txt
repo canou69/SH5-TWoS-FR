@@ -1,0 +1,2 @@
+Placez le dossier SM_Carrier_Aircraft_Testing dans votre dossier \MODS et activez-le via JSGME pour tester l'apparition d'avions depuis les porte-avions
+Placez le dossier SM_Airbase_Testing dans votre dossier \MODS et activez-le via JSGME pour tester l'apparition d'avions depuis les bases aériennes

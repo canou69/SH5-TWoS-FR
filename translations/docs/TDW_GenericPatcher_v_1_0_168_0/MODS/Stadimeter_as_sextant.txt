@@ -1,0 +1,6 @@
+Ce patch ajoute quatre nouvelles commandes au jeu :
+
+Stadimeter_active - appelée par le jeu, pas par l'utilisateur. Passe 1 dans Param1 si actif, 0 dans Param1 si inactif
+Enable_Sextant - appelée par l'utilisateur pour activer le sextant (permet d'utiliser le stadimètre comme sextant)
+Disable_Sextant - appelée par l'utilisateur pour désactiver le sextant
+Sextant_angle - appelée par le jeu, pas par l'utilisateur. Passe l'angle sous forme de flottant dans Param1Float.

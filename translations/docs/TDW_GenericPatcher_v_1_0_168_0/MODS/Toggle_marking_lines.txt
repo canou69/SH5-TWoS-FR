@@ -1,0 +1,5 @@
+Ce patch ajoute une nouvelle commande au jeu :
+
+Toggle_marking_lines
+
+Cette commande affiche ou masque les lignes de repère du périscope

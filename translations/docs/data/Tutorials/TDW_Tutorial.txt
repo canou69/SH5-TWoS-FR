@@ -1,0 +1,254 @@
+; Modifié par TheDarkWraith pour NewUIs_TDC_7_4_0
+; Modifié le 5/19/2013 @ 1730
+;
+;
+; Tutoriel
+; Permet de définir des tutoriels. Un seul tutoriel peut figurer dans un fichier. La boîte de tutoriel se compose d'un titre, d'une zone de texte et d'une barre de commandes située en bas de la boîte de tutoriel. La barre de commandes contient les ;commandes suivantes : Play, Pause, Stop et Next. Next fait passer le tutoriel au texte suivant à afficher. Play démarre le tutoriel. Pause met en pause ou relance le ;tutoriel. Stop arrête le tutoriel (et le ramène à son début). Vous pouvez consulter les textes précédents en plaçant la souris dans la zone de texte de la boîte de tutoriel et en utilisant la molette pour faire défiler vers le haut ou le bas. Pour reprendre à un moment antérieur du tutoriel, placez la souris dans le texte. Faites défiler vers le haut jusqu'au point d'où vous voulez repartir. Si le fond du texte est noir, faites un clic gauche pour reprendre à partir de là. S'il n'est pas noir, vous ne pouvez pas reprendre à partir de là.
+;
+;
+; format :
+; command|a|b|c|d|e|f
+;
+; command est le nom de la commande à exécuter
+; a = paramètre 1 de la commande
+; b = paramètre 2 de la commande
+; c = paramètre 3 de la commande
+; d = paramètre 4 de la commande
+; e = paramètre 5 de la commande
+; f = paramètre 6 de la commande (doit être une variable, un pointeur ou une valeur décimale (float). C'est le temps d'attente avant l'envoi de la commande suivante. Par ex. :  5f vaut 5 secondes, 2.5f vaut 2,5 secondes, 0f signifie aucune attente)
+;
+; Modificateurs de texte :
+; chaque modificateur doit être utilisé seul - ils ne peuvent pas être combinés !
+; {{b}}...{{/b}} - met le texte en gras
+; {{red}}...{{/red}} - met le texte en rouge
+; {{green}}...{{/green}} - met le texte en vert
+; {{yellow}}...{{/yellow}} - met le texte en jaune
+; utilisation :  DisplayText|Testing {{red}}by{{/red}} TDW. {{yellow}}Testing complete!{{/yellow}}|0|0|0|0|0
+;
+;
+;DisplayText|a|0|0|0|0|f - affiche le texte a dans la boîte de tutoriel. e définit le temps d'attente avant l'envoi de la commande suivante. a peut être une variable ou un pointeur (à encadrer par <>). Le texte peut comporter des modificateurs.
+;
+;AddDisplayText|a|0|0|0|0|f - ajoute le texte a au texte déjà affiché dans la boîte de tutoriel. a peut être une variable ou un pointeur (à encadrer par <>). Le texte peut comporter des modificateurs.
+;
+;DisplayHotKey|a|b|0|0|0|f - affiche le raccourci clavier de l'élément a défini dans le fichier d'options utilisateur (si le raccourci nécessite Shift, il s'affichera sous la forme 'Shift+touche du raccourci'). Si b != None, le texte b sera ajouté au raccourci affiché. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;CommandsVisible|a|0|0|0|0|f - masque (0) ou affiche (1) les commandes de la barre de commandes en bas de la boîte de tutoriel. a = 0 (masquer). a = 1 (afficher). a et e peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;CommandsEnabled|a|0|0|0|0|f - active (1) ou désactive (0) les commandes de la barre de commandes en bas de la boîte de tutoriel. La commande 'Play' prend la valeur opposée à celle fournie. a = 0 (désactivé). a = 1 (activé). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;PlayEnabled|a|0|0|0|0|f - active (1) ou désactive (0) la commande Play de la barre de commandes en bas de la boîte de tutoriel. a = 0 (désactivé). a = 1 (activé). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;NextVisible|a|0|0|0|0|f - masque (0) ou affiche (1) la commande Next de la barre de commandes en bas de la boîte de tutoriel. a = 0 (masquer). a = 1 (afficher). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;NextEnabled|a|0|0|0|0|f - active (1) ou désactive (0) la commande Next de la barre de commandes en bas de la boîte de tutoriel. a = 0 (désactivé). a = 1 (activé). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetMI|a|b|0|0|0|f - définit l'élément de menu a à utiliser. b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;ShowMICircle|a|0|0|0|0|f - dessine un cercle qui se rétrécit autour de l'élément de menu choisi par SetMI. Quand le cercle atteint la taille de l'élément de menu, il clignote a fois pour attirer l'attention sur cet élément. Au bout d'un court moment, il cesse de clignoter et disparaît. Le nombre de clignotements est défini par a. a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetAndShowMICircle|a|b|c|0|0|f - combine les commandes SetMI et ShowMICircle en une seule commande. L'élément de menu est défini par 'a'. Le nombre de clignotements est défini par c. b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a, b et c peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;ShowMIRectangle|a|0|0|0|0|f - dessine un rectangle qui se rétrécit autour de l'élément de menu choisi par SetMI. Quand le rectangle atteint la taille de l'élément de menu, il clignote a fois pour attirer l'attention sur cet élément. Au bout d'un court moment, il cesse de clignoter et disparaît. Le nombre de clignotements est défini par a. a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetAndShowMIRectangle|a|b|c|0|0|f - combine les commandes SetMI et ShowMIRectangle en une seule commande. L'élément de menu est défini par 'a'. Le nombre de clignotements est défini par c. b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a, b et c peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;SetAdvancedHud|a|0|0|0|0|f - active (1) ou désactive (0) le HUD avancé.  a = 0 (HUD normal). a = 1 (HUD avancé). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetTutorialVisibility|a|0|0|0|0|f - définit la visibilité de la boîte de tutoriel. a = 0 (masquée). a = 1 (affichée). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetVisibility|a|b|c|0|0|f - rend l'élément de menu a masqué (0) ou visible (1). c = 0 (masquer). c = 1 (afficher). b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a, b et c peuvent être des variables ou des pointeurs (à encadrer par <>). REMARQUE : cette commande NE modifie PAS l'élément de menu défini par une commande SetMI !
+;
+;SetMIVisibility|a|0|0|0|0|f - rend l'élément de menu défini par SetMI masqué (0) ou visible (1). a = 0 (masquer). a = 1 (afficher). a peut être une variable ou un pointeur (à encadrer par <>). 
+;
+;SetCheckState|a|b|c|d|0|f - définit l'état de coche de l'élément de menu a : non coché (0) ou coché (1). Le gestionnaire d'événement de cet élément de menu sera appelé si d = 1. Si vous ne voulez pas que le gestionnaire d'événement soit appelé, indiquez 0 pour d. c = 0 (non coché). c= 1 (coché ). REMARQUE : cette commande NE modifie PAS l'élément de menu défini par une commande SetMI ! b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a, b, c et d peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;SetMICheckState|a|b|0|0|0|f - définit l'état de coche de l'élément de menu défini par SetMI : non coché (0) ou coché (1). Le gestionnaire d'événement de cet élément de menu sera appelé si b = 1. Si vous ne voulez pas que le gestionnaire d'événement soit appelé, indiquez 0 pour b. a = 0 (non coché). a = 1 (coché ). a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;ExecuteAutomationCommand|a|0|0|0|0|f - exécute une commande d'automatisation a, définie dans \data\Automation\TDW_Automation.txt ou dans \data\cfg\Commands.cfg. Le temps d'attente avant l'envoi de la commande de tutoriel suivante est défini par le dernier paramètre de la commande d'automatisation 'a'. a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetTutorialImage|a|0|0|0|0|f - définit l'image a à utiliser comme image du tutoriel. Les images de tutoriel se trouvent dans \data\Menu\Gui\Tutorial Images. L'image 'a' doit être indiquée par son seul nom (sans extension). Le format d'image .dds est le SEUL format valide. L'image peut contenir une couche alpha. a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;DisplayTutorialImage|a|0|0|0|0|f - définit la visibilité de l'image du tutoriel (0 = masquée, 1 = affichée). a = 0 (masquer). a = 1 (afficher). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetTutorialImageSize|a|b|0|0|0|f - fixe la taille du cadre de l'image du tutoriel à a pixels sur b pixels. La taille minimale du cadre de l'image du tutoriel est de 160 X 120 pixels. Il n'y a pas de taille maximale. La taille par défaut du cadre de l'image du tutoriel au lancement du jeu est de 320 X 240 pixels. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;CheckGameplaySetting|a|b|c|0|0|f - vérifie si le réglage de jeu a a la valeur b (désactivé = 0, activé = 1). Le résultat est stocké dans c. Si c vaut None, le résultat est stocké dans g_TR1. Si le réglage de jeu a la valeur b, True est stocké dans c, sinon False est stocké dans c. a et b peuvent être des variables ou des pointeurs (à encadrer par <>). c, s'il est utilisé, peut être une variable ou un pointeur et doit être encadré par <<>>, ou indiquez None. Les réglages de jeu se trouvent dans ScriptManager-->Class Definitions-->GameWrapper-->Nested types-->Enums-->GameplaySettingsEntries
+;
+;CheckGUIDialValueInRange|a|b|c|d|0|f - vérifie que la valeur du cadran d'interface a est comprise entre b (min) et c (max). Le résultat est stocké dans d. Si d vaut None, le résultat est stocké dans g_TR1. a, b et c peuvent être des variables ou des pointeurs (à encadrer par <>). d, s'il est utilisé, peut être une variable ou un pointeur et doit être encadré par <<>>, ou indiquez None pour d. Tous les cadrans se trouvent dans ScriptManager-->Class Definitions-->GuiDialsWrapper-->Nested types-->Enums-->DialTypes. Indiquez 'Current_Heading' pour a si vous voulez le cap actuel du sous-marin. REMARQUE : stocke une valeur temporaire dans g_TR1, donc attention : si une valeur était déjà stockée dans g_TR1, elle sera écrasée !!
+;
+;GetGUIDialValue|a|b|0|0|0|f - obtient la valeur du cadran d'interface 'a'. Le résultat est stocké dans b. Si b vaut None, le résultat est stocké dans g_TR1. a peut être une variable ou un pointeur (à encadrer par <>). b, s'il est utilisé, peut être une variable ou un pointeur et doit être encadré par <<>>, ou indiquez None. Tous les cadrans se trouvent dans ScriptManager-->Class Definitions-->GuiDialsWrapper-->Nested types-->Enums-->DialTypes. Indiquez 'Current_Heading' pour a si vous voulez le cap actuel du sous-marin
+;
+;Label|a|0|0|0|0|f - définit une étiquette utilisateur a, pour les sauts et les autres commandes de branchement. a peut être une variable ou un pointeur (à encadrer par <>). REMARQUE : toutes les étiquettes sont stockées dans des variables globales !
+;
+;Jump|a|0|0|0|0|f - saute à la commande Label portant le nom a. a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;Call|a|0|0|0|0|f - enregistre la prochaine commande à exécuter sur la « pile » (conservant ainsi la position actuelle dans le tutoriel). Effectue un saut vers a (a est un Label, une variable ou un pointeur). Sert à exécuter des fonctions. Une fois la fonction terminée, elle doit envoyer une commande Return. a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;Return|0|0|0|0|0|f - retire du sommet de la pile la prochaine commande à exécuter (l'exécution revient ainsi à l'endroit du tutoriel qui suit la dernière commande Call exécutée).
+;
+;Operation|a|b|c|d|e|f - effectue l'opération a sur b et c. d, s'il est utilisé, est une commande Label valide ou une variable/un pointeur vers une commande Label. a peut être une variable ou un pointeur (à encadrer par <>). b, c et d, s'ils sont utilisés, peuvent être des variables ou des pointeurs et doivent être encadrés par <<>>, ou indiquez None.
+; si b vaut None, l'opérande 1 est la valeur lue dans g_TR1, sinon l'opérande 1 est la valeur lue pour b (si la valeur lue est un pointeur, il sera déréférencé)
+; si c est une valeur littérale (par ex. 5 ou 7.9), elle doit être suivie d'un indicateur de type. Indiquez u pour un entier non signé, i pour un entier, f pour un décimal (float) et rien pour une chaîne
+; si a vaut + ou -, e définit le type de cadran :  0 = pas un cadran,  1 = un cadran dont les valeurs vont de -180 à 180,  2 = un cadran dont les valeurs vont de 0 à 360
+;
+;Les opérations possibles sont les suivantes :
+; 
+;+ - effectue une addition
+;- - effectue une soustraction
+;* - effectue une multiplication
+;/ - effectue une division (si l'une des valeurs est un décimal, le résultat sera un décimal. Si les deux valeurs sont des entiers, on obtient une division entière)
+;% - effectue un modulo (obtient le reste)
+;// - effectue une division non entière (le second opérande est d'abord converti en décimal)
+;^ - effectue une élévation à la puissance (par ex. operand1 = operand1 ^ operand2 - l'opérande 1 est élevé à la puissance de l'opérande 2)
+;abs - obtient la valeur absolue de l'opérande 1
+;> - teste si opérande 1 > opérande 2. Résultat stocké dans g_TR1
+;j> - teste si opérande 1 > opérande 2 et, si c'est le cas, saute à d
+;>= - teste si opérande 1 >= opérande 2. Résultat stocké dans g_TR1
+;j>= - teste si opérande 1 >= opérande 2 et, si c'est le cas, saute à d
+;< - teste si opérande 1 < opérande 2. Résultat stocké dans g_TR1
+;j< - teste si opérande 1 < opérande 2 et, si c'est le cas, saute à d
+;<= - teste si opérande 1 <= opérande 2. Résultat stocké dans g_TR1
+;j<= - teste si opérande 1 <= opérande 2 et, si c'est le cas, saute à d
+;!= - teste si opérande 1 != opérande 2. Résultat stocké dans g_TR1
+;j!= - teste si opérande 1 != opérande 2 et, si c'est le cas, saute à d
+;== - teste si opérande 1 == opérande 2. Résultat stocké dans g_TR1
+;j== - teste si opérande 1 == opérande 2 et, si c'est le cas, saute à d
+;mov - copie la valeur de l'opérande 2 dans l'opérande 1
+;movp - crée un pointeur vers l'opérande 2 et le stocke dans l'opérande 1. L'opérande 2 doit être un Label, une variable ou un pointeur, encadré par <<>>
+;uint - convertit l'opérande 2 en entier non signé et le stocke dans l'opérande 1
+;int - convertit l'opérande 2 en type entier et le stocke dans l'opérande 1
+;float - convertit l'opérande 2 en type décimal (float) et le stocke dans l'opérande 1
+;str - convertit l'opérande 2 en type chaîne et le stocke dans l'opérande 1
+;jtrue - teste si opérande 1 == True et, si c'est le cas, saute à d
+;jfalse - teste si opérande 1 == False et, si c'est le cas, saute à d
+;rtrue - teste si opérande 1 == True et, si c'est le cas, exécute une commande Return
+;rfalse - teste si opérande 1 == False et, si c'est le cas, exécute une commande Return
+;
+;Random|a|b|c|d|0|f - tire un nombre aléatoire entre b et c et le stocke dans a. Si a vaut None, le résultat sera stocké dans g_TR1. Si d = 0, une valeur entière sera tirée. Si d = 1, une valeur décimale sera tirée. b est la valeur minimale. c est la valeur maximale (indiquez 1 de plus que la valeur maximale pour que cette valeur soit possible : par ex., vous voulez tirer un nombre aléatoire entre 2 et 10. Vous indiquerez alors 2 pour le min et 11 pour le max). b et c peuvent être des variables ou des pointeurs (à encadrer par <>). a peut être une variable ou un pointeur et doit être encadré par <<>>.
+;
+GetContactName|a|0|0|0|0|f - obtient le nom du contact actuellement sélectionné ou verrouillé et le stocke dans a. Si a vaut None, le résultat sera stocké dans g_TR1. Si le contact n'est pas identifié, un nom de classe générique sera donné. Si aucun contact n'est sélectionné ou verrouillé, ou si le poste actuel n'est pas l'un des postes d'optique, 'Error' sera stocké dans a.
+;
+GetContactHeading|a|0|0|0|0|f - obtient le cap du contact actuellement sélectionné ou verrouillé et le stocke dans a. Si a vaut None, le résultat sera stocké dans g_TR1. Si aucun contact n'est sélectionné ou verrouillé, la commande sera ignorée. a peut être une variable ou un pointeur (à encadrer par <>). 
+;
+GetContactDistance|a|0|0|0|0|f - obtient la distance entre le contact actuellement sélectionné ou verrouillé et le sous-marin, et la stocke dans a. Si a vaut None, le résultat sera stocké dans g_TR1. Si aucun contact n'est sélectionné ou verrouillé, la commande sera ignorée. a peut être une variable ou un pointeur (à encadrer par <>). 
+;
+RotateCameraTo|a|b|0|0|0|f - fait pivoter la caméra active vers a degrés. La durée de rotation vers a est définie par b (en secondes). À utiliser uniquement dans les vues d'optique ! a et b peuvent être des variables ou des pointeurs (à encadrer par <>). 
+;
+CheckInRange|a|b|c|d|0|f - vérifie que la valeur a est comprise entre b (min) et c (max). Le résultat est stocké dans d. Si d vaut None, le résultat est stocké dans g_TR1. a, b et c peuvent être des variables ou des pointeurs (à encadrer par <>). d, s'il est utilisé, peut être une variable ou un pointeur et doit être encadré par <<>>, ou indiquez None pour d.
+;
+GetAngle|a|b|0|0|0|f - obtient l'angle entre le sous-marin et le contact ou entre le contact et le sous-marin (sert surtout à déterminer l'AOB du contact). Si a == 0, obtient l'angle entre le sous-marin et le contact (angle brut). Si a == 1, obtient l'AOB du sous-marin par rapport au contact. Si a == 2, obtient l'angle entre le contact et le sous-marin (angle brut). Si a == 3, obtient l'AOB du contact. Le résultat est stocké dans b. Si b vaut None, le résultat est stocké dans g_TR1. a peut être une variable ou un pointeur (à encadrer par <>). b, s'il est utilisé, peut être une variable ou un pointeur et doit être encadré par <<>>, ou indiquez None pour b.
+;
+;WaitForNext|0|0|0|0|0|f - attend que le bouton Next soit pressé avant d'envoyer la commande suivante.
+;
+;WaitForDepth|a|b|0|0|0|f - attend que le sous-marin du joueur ait atteint la profondeur indiquée a (à +- b mètres) avant d'envoyer la commande suivante. a et b sont uniquement des valeurs décimales positives ! Indiquez 0 pour la surface. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForSpeed|a|b|0|0|0|f - attend que le sous-marin du joueur ait atteint la vitesse indiquée a (à +- b nœuds) avant d'envoyer la commande suivante. a peut être une valeur décimale +-. b est uniquement une valeur décimale positive ! a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForHeading|a|b|0|0|0|f - attend que le sous-marin du joueur ait atteint le cap indiqué a (à +- b degrés, b devant valoir au moins 2) avant d'envoyer la commande suivante. a et b sont uniquement des valeurs entières positives ! a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForCommand|a|0|0|0|0|f - attend que la commande a ait été ordonnée. La valeur de a se trouve dans \data\Cfg\Commands.cfg (ce peut être n'importe quelle commande valide de ce fichier). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;WaitMIVisible|a|0|0|0|0|f - attend que la visibilité de l'élément de menu (défini auparavant par SetMI) soit a. a = 0 (masqué). a = 1 (visible). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetAndWaitMIVisible|a|b|c|0|0|f - combine les commandes SetMI et WaitMIVisible en une seule commande. L'élément de menu est défini par 'a'. b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. c indique s'il faut attendre que l'élément soit visible (1) ou masqué (0). c = 0 (masqué). c = 1 (visible). a, b et c peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitMICheckState|a|0|0|0|0|f - attend que l'état de coche de l'élément de menu (défini auparavant par SetMI) soit a. a = 0 (non coché). a = 1 (coché). a peut être une variable ou un pointeur (à encadrer par <>).
+;
+;SetAndWaitMICheckState|a|b|c|0|0|f - combine les commandes SetMI et WaitMICheckState en une seule commande. L'élément de menu est défini par 'a'. L'état de coche est c. c = 0 (non coché). c = 1 (coché). b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a, b et c peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForStation|a|b|0|0|0|f - attend que le poste a soit activé (1) ou désactivé (0). b = 0 (désactivé). b = 1 (activé). a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+Les noms de postes valides sont :
+;	AttackPeriscope - poste du périscope d'attaque
+;	ObsPeriscope - poste du périscope d'observation
+;	UZO - poste UZO
+;	Sonar - poste sonar (hydrophone)
+;	Radar - poste radar
+;	Hud - poste dont la nature est incertaine !
+;	FlakGun - poste du canon antiaérien
+;	CaptainsBed - poste de la couchette du commandant
+;	Binocular - poste des jumelles
+;	DeckGun - poste du canon de pont
+;	None - aucun poste défini (poste par défaut au lancement du jeu)
+;
+;WaitForContactSelected|0|0|0|0|0|f - attend qu'un contact ait été sélectionné (dans le réticule de l'optique). Cela ne signifie pas que la cible est verrouillée ! REMARQUE : si une cible est verrouillée, le jeu considère le contact comme sélectionné (True) !
+;
+;WaitForContactDeselected|0|0|0|0|0|f - attend qu'un contact ait été désélectionné (hors du réticule de l'optique).
+;
+;WaitForContactLocked|0|0|0|0|0|f - attend qu'un contact ait été verrouillé.
+;
+;WaitForContactUnlocked|0|0|0|0|0|f - attend qu'un contact ait été déverrouillé.
+;
+;WaitForClick|a|b|0|0|0|f - attend que l'on ait cliqué sur l'élément de menu a. (REMARQUE : ceci réinitialise l'élément de menu défini par SetMI. Une fois l'élément cliqué, SetMI ne désigne plus aucun élément.) b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForMouseLeftButtonClick|a|b|0|0|0|f - attend que l'on ait cliqué sur l'élément de menu a avec le bouton gauche de la souris. (REMARQUE : ceci réinitialise l'élément de menu défini par SetMI. Une fois l'élément cliqué, SetMI ne désigne plus aucun élément.) b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez 0 pour ne pas rechercher de nom. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForMouseLeftButtonDown|a|b|0|0|0|f - attend que le bouton gauche de la souris soit enfoncé sur l'élément de menu a. (REMARQUE : ceci réinitialise l'élément de menu défini par SetMI. Une fois l'élément cliqué, SetMI ne désigne plus aucun élément.) b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForMouseLeftButtonUp|a|b|0|0|0|f - attend que le bouton gauche de la souris soit relâché sur l'élément de menu a. (REMARQUE : ceci réinitialise l'élément de menu défini par SetMI. Une fois l'élément cliqué, SetMI ne désigne plus aucun élément.) b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom.  a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForMouseIn|a|b|0|0|0|f - attend que la souris soit sur l'élément de menu a. (REMARQUE : ceci réinitialise l'élément de menu défini par SetMI. Une fois l'élément cliqué, SetMI ne désigne plus aucun élément.) b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForMouseOut|a|b|0|0|0|f - attend que la souris ait quitté l'élément de menu a. (REMARQUE : ceci réinitialise l'élément de menu défini par SetMI. Une fois l'élément cliqué, SetMI ne désigne plus aucun élément.) b définit le nom à rechercher dans le champ .Text de l'élément de menu. b sert généralement dans les listes où plusieurs éléments dérivent du même objet et ont chacun un texte différent dans le champ .Text. Indiquez None pour ne pas rechercher de nom. a et b peuvent être des variables ou des pointeurs (à encadrer par <>).
+;
+;WaitForKeyDown|a|0|0|0|0|f - attend que la touche a soit enfoncée. a peut être une variable ou un pointeur (à encadrer par <>). Les touches valides se trouvent dans ScriptManager-->Class Definitions-->MenuKeyManagerWrapper-->Nested types-->Enums-->Keys
+;
+;WaitForKeyUp|a|0|0|0|0|f - attend que la touche a soit relâchée. a peut être une variable ou un pointeur (à encadrer par <>). Les touches valides se trouvent dans ScriptManager-->Class Definitions-->MenuKeyManagerWrapper-->Nested types-->Enums-->Keys
+;
+;Wait|0|0|0|0|0|f -  f définit le temps d'attente avant l'envoi de la commande suivante. f peut être une variable ou un pointeur (à encadrer par <>).
+;
+;END|0|0|0|0|0|0 - marque la fin du script (arrête son exécution). Nécessaire si des « fonctions » sont définies à la fin du tutoriel.
+;
+;
+; La classe Tutorial ne « connaît » actuellement que les pages suivantes (pour SetMI, ShowMICircle, SetAndShowMICircle, ShowMIRectangle, SetAndShowMIRectangle, SetAndWaitMIVisible) :
+;PageTutorial
+;PageDefaultHud
+;Pagelayout
+;Pagenavigationmap
+;PageUZO
+;Pageattackperiscope
+;Pageobsperiscope
+;PageShipsJournal
+;PageAutomation
+;PageXO_TDC_Dialog
+;PageTDC
+;PageTAIMapFeatures
+;PageNavMapFeatures
+;PageUserRadio
+;PageGramophone
+;PageCrew
+;PageClock
+;PageCharacterDialog
+;PageChalkBoard
+;PageTorpedoSolution
+;
+;
+; Un script de tutoriel se définit en commençant par l'en-tête [TITLE], suivi du nom du tutoriel sur la ligne suivante (ce nom apparaîtra dans le titre de la boîte de tutoriel). Juste après vient l'en-tête ;[DESCRIPTION], suivi de votre description de ce script (qui peut être vide), puis de [DESCRIPTION_END]. La description apparaîtra comme infobulle du titre. Après l'en-tête de description vient l'en-tête de style d'interface, qui indique pour quel style d'interface ce tutoriel est conçu. Valeurs possibles : SH5Enhanced, SH3Style, SH4Style et Any. Juste après vient l'en-tête [HISTORICMISSION]. Cet en-tête affichera dans le menu principal du jeu la mission historique recommandée pour ce tutoriel lorsque celui-ci est sélectionné. Juste après vient l'en-tête [COMMANDS]. Puis vos commandes, une par ligne, et enfin [COMMANDS_END]. Un seul tutoriel est autorisé par fichier !
+;
+; exemple :
+;
+; le titre tient sur une seule ligne !
+[TITLE]
+Tutorial test #1
+[TITLE_END]
+
+; peut être vide, c.-à-d. rien entre les balises d'en-tête, auquel cas aucune infobulle ne sera affichée
+[DESCRIPTION]
+Testing the new Automation Tutorial class
+Testing...
+[DESCRIPTION_END]
+
+; indiquez SH5Enhanced, SH3Style, SH4Style ou Any ( séparez plusieurs styles par des virgules. Par ex. : SH3Style,SH4Style )
+[UISTYLE]
+SH5Enhanced
+[UISTYLE_END]
+
+; une seule ligne ! Indiquez Any pour n'importe quelle mission
+; Le nom de la mission historique doit être repris de la ligne MissionTitle= du fichier .tsr de la mission historique associée
+[HISTORICMISSION]
+Any
+[HISTORICMISSION_END]
+
+[COMMANDS]
+....
+[COMMANDS_END]
+

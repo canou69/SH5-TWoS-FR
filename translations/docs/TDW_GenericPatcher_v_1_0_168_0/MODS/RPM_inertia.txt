@@ -1,0 +1,15 @@
+Comment modifier les multiplicateurs de régime (RPM) pour chaque type de classe :
+
+Trouvez ceci dans le fichier \Patches\SH5\TDW_SHSim_Patch.S5P (vous pouvez l'ouvrir avec le Bloc-notes) :
+
+; +0x0 = RPM multiplier for Warship units (0.1)
+; +0x4 = RPM multiplier for Merchant units (0.05)
+; +0x8 = RPM multiplier for Sub units (0.05)
+; +0xC = RPM multiplier for Air units (1.0)
+Code6=0x60,CDCCCC3DCDCC4C3DCDCC4C3D0000803F
+
+Réglez les valeurs après 0x60, comme vous le souhaitez
+
+REMARQUE : les valeurs doivent être positives ! Une valeur de 1.0 signifie que le multiplicateur de régime d'origine n'est pas modifié. Des valeurs >1.0 feront monter l'arbre/l'hélice en régime plus vite qu'à l'origine !
+
+Ce multiplicateur est multiplié par le multiplicateur de régime d'origine, ce qui donne le nouveau multiplicateur de régime. La différence entre le régime maximal de l'ordre transmis au chadburn et le régime actuel est multipliée par ce multiplicateur ajusté, puis ajoutée au régime actuel, ce qui donne le nouveau régime actuel (et donc l'inertie de l'arbre/de l'hélice !). Ce calcul est fait à chaque image du jeu.

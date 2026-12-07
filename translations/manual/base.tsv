@@ -1,0 +1,231 @@
+*	19391215|The Uruguayan government gives the Admiral of the Graf Spee 36 hours to leave harbour.||Bdu	19391215|Le gouvernement uruguayen donne 36 heures à l'amiral du Graf Spee pour quitter le port.||BdU
+data/menu/menu.txt	[strings]2051	Vous devez verrouiller un navire pour ouvrir le manuel de reconnaissance et l'identifier 
+data/upcdatage/upclocalization/upclocalization.tsr	[text]Ability-Active-Silence-Engines-Description	L'officier mécanicien sait régler le moteur électrique pour obtenir une signature sonar minimale à une vitesse donnée ; tant que le moteur reste à ce régime, le bruit est réduit. Tout changement de vitesse pendant que cette capacité est active en annule l'effet.
+data/menu/menu.txt	[strings]6269	En avant, vitesse maximum !
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	0	&Fichier
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1	&Ouvrir
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	2	O&uvrir...
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	3	&Fermer
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	4	Définir le &chemin de menu.txt...
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	5	Définir le dossier d'&installation de SH5...
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	6	&Enregistrer
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	7	Enregistrer &sous...
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	8	&Quitter
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	20	É&dition
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	21	&Options
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	22	&Choisir la langue
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	30	&Aide
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	101	Erreur de fichier
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	102	Impossible d'ouvrir {0} en lecture. Exception : {1}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	103	Impossible d'ouvrir {0} en écriture. Exception : {1}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	104	Impossible d'ouvrir {0} pour vérifier la version
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	105	Impossible d'ouvrir {0} en lecture
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	500	Le fichier d'options a changé. Enregistrer les modifications ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	501	Fichier modifié
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	502	Choisir le fichier d'options à modifier/configurer
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	503	Vérification de la version du fichier d'options.
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	504	Le fichier d'options {0} n'est pas utilisable avec cette application
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	505	Lecture de menu.txt pour le nombre maximal d'entrées.
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	506	Impossible de lire le nombre maximal d'entrées dans menu.txt
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	507	Lecture du fichier d'options.
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	508	Échec de la lecture du fichier d'options {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	509	Construction de l'affichage.
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	510	Échec de la construction et du remplissage des onglets
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	511	Fichier lu et affiché
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	512	Le fichier d'options a changé. Enregistrer les modifications ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	513	Fichiers menu
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	514	Choisir menu.txt dans
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	515	Chemin de menu.txt défini sur {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	516	Choisir le dossier de Silent Hunter 5
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	517	Dossier d'installation de SH5 défini sur {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	518	Schnorchel activé pour {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	519	Schnorchel désactivé pour {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	520	Enregistrer les modifications de {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	521	Enregistrer
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	522	fichiers
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	523	Enregistrer le fichier d'options sous...
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	524	Enregistrement de {0}.
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	525	Enregistrement dans {0}...
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	526	{0} enregistré
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	527	Impossible d'enregistrer {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	528	Version incompatible
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	529	Lecture de la propriété MaxStrings de menu.txt...
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	530	MaxStrings vaut {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	531	menu.txt introuvable
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	532	Lecture de {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	533	Entrée invalide. Entrée CATEGORY manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	534	Entrée invalide. Entrée TYPE manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	535	Entrée invalide. Entrée DESCRIPTION manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	536	Entrée invalide. Entrée VALUES manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	537	Entrée invalide. MIN sans valeur\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	538	Entrée invalide. Valeur MIN non entière (puissance de 2)\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	539	Entrée invalide. Valeur MIN non puissance de 2\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	540	Entrée invalide. Valeur MIN non décimale\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	541	Entrée invalide. Valeur MIN non entière\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	542	Entrée invalide. Déclaration de référence MIN manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	543	Entrée invalide. Référence MIN manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	544	Entrée invalide. ] final de MIN manquant\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	545	Entrée invalide. MAX sans valeur\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	546	Entrée invalide. Valeur MAX non entière (puissance de 2)\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	547	Entrée invalide. Valeur MAX non puissance de 2\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	548	Entrée invalide. Valeur MAX non décimale\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	549	Entrée invalide. Valeur MAX non entière\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	550	Entrée invalide. Déclaration de référence MAX manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	551	Entrée invalide. Référence MAX manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	552	Entrée invalide. ] final de MAX manquant\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	553	Entrée invalide. VALUES ne contient pas 32 entrées\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	554	Entrée invalide. VALUES invalides\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	555	Entrée invalide. COUNT sans valeur\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	556	Entrée invalide. Paramètre COUNT manquant dans VALUES\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	557	Entrée invalide. COUNT n'a pas de valeur\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	558	Entrée invalide. Valeur de COUNT incorrecte\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	559	Entrée invalide. Entrée DEFAULT manquante\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	560	Raccourci par défaut invalide\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	561	Entrée par défaut invalide. [ et/ou ] manquant\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	562	Entrée par défaut invalide. Entrées COUNT de VALUES manquantes\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	563	Entrée par défaut invalide. \" de début et/ou de fin manquant\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	564	Entrée invalide. Valeur de l'option introuvable\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	565	Raccourci d'option invalide\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	566	Entrée d'option invalide. [ et/ou ] manquant\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	567	Entrée d'option invalide. Entrées COUNT de VALUES manquantes\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	568	Entrée d'option invalide. \" de début et/ou de fin manquant\r\nLigne lue : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	569	Entrée d'option invalide. La valeur n'est ni True ni False
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	570	Entrée par défaut invalide. La valeur par défaut n'est ni True ni False
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	571	Entrée d'option invalide. La valeur n'est pas décimale
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	572	Entrée par défaut invalide. La valeur par défaut n'est pas décimale
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	573	Entrée d'option invalide. La valeur n'est pas entière
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	574	Entrée par défaut invalide. La valeur par défaut n'est pas entière
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	575	Entrée d'option invalide. La valeur n'est pas entière (puissance de 2)
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	576	Entrée d'option invalide. La valeur n'est pas une puissance de 2
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	577	Entrée par défaut invalide. La valeur par défaut n'est pas entière (puissance de 2)
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	578	Entrée par défaut invalide. La valeur par défaut n'est pas une puissance de 2
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	579	Entrée d'option invalide. La valeur n'est pas un format de couleur valide
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	580	Entrée par défaut invalide. La valeur par défaut n'est pas un format de couleur valide
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	581	Entrée d'option invalide. La valeur n'est pas un format de tableau de bits valide
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	582	Entrée par défaut invalide. La valeur par défaut n'est pas un format de tableau de bits valide
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	583	Entrée d'option invalide. Entrées de menu manquantes dans la valeur
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	584	Entrée d'option invalide. La valeur contient une entrée de menu supérieure à la propriété MaxStrings
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	585	Entrée d'option invalide. La valeur contient une entrée de menu invalide
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	586	Entrée par défaut invalide. Entrées de menu manquantes dans la valeur par défaut
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	587	Entrée par défaut invalide. La valeur par défaut contient une entrée de menu supérieure à la propriété MaxStrings
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	588	Entrée par défaut invalide. La valeur par défaut contient une entrée de menu invalide
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	589	Entrée d'option invalide. Valeur mal définie
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	590	Catégorie {0}:{1} modifiée de {2} à {3}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	591	Vous avez cliqué sur l'option {0}\r\nSa valeur actuelle est {1}\r\nModification impossible : cette fonction n'est pas encore activée
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	592	Raccourci invalide. Entrées requises manquantes
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	593	Raccourci invalide. [ initial manquant
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	594	Raccourci invalide. Entrée « activé » non reconnue
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	595	Raccourci invalide. Entrée de touche manquante
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	596	Raccourci invalide. Entrée de touche non reconnue
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	597	Raccourci invalide. Touche vide
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	598	Raccourci invalide. Touche non définie
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	599	Raccourci invalide. Entrée « Maj requise » non reconnue
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	600	Raccourci invalide. Entrée « Ctrl requise » non reconnue
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	601	Raccourci invalide. Entrée « Alt requise » non reconnue
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	602	Raccourci invalide. Entrée « activé » non reconnue
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	603	Type inconnu : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	604	{0} existe={1}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	605	Fichier CFG manquant ! Création du fichier cfg... Veuillez relancer l'application
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	606	Lecture du fichier cfg...
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	607	Impossible d'ouvrir {0} en lecture
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	608	En-tête trouvé : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	609	Entrée trouvée : {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	610	Impossible d'ouvrir {0} pour mettre à jour les entrées\r\nException : {1}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	611	{0} mis à jour
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	612	Fichier : exception sur {0} !
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	613	Fichier (écriture) : exception sur {0} !
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	614	Mettre à jour les fichiers de SH5 avec le numéro de coque de l'U-boot ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	616	Mettre à jour {0} avec le numéro de coque {1} ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	617	Numéro de coque de l'U-boot mis à jour dans {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	618	Mise à jour du fichier
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	619	Échec de la mise à jour du numéro de coque dans {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	620	Mettre à jour {0} avec le numéro de coque {1} ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	621	Numéro de coque de l'U-boot mis à jour dans {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	622	Échec de la mise à jour du numéro de coque dans {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	623	Mettre à jour les sauvegardes avec le numéro de coque {0} ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	624	Mettre à jour les fichiers de campagne avec le numéro de coque {0} ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	625	Mettre à jour les fichiers de SH5 avec le nom du commandant ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	626	Mettre à jour {0} avec le nom de commandant {1} ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	627	Nom du commandant mis à jour dans {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	628	Échec de la mise à jour du nom du commandant dans {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	629	Mettre à jour les sauvegardes avec le nom de commandant {0} ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	630	Mettre à jour les fichiers de campagne avec le nom de commandant {0} ?
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	631	Valeur invalide. Réessayez
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	632	Valeur invalide. Elle doit être supérieure ou égale à {0}. Réessayez
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	633	Valeur invalide. Elle doit être inférieure ou égale à {0}. Réessayez
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	634	Valeur invalide. Elle doit être une puissance de 2. Réessayez
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1500	Chemin de menu.txt défini sur {0}
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1501	Ouverture du fichier d'options annulée par l'utilisateur, ou chemin incorrect
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1504	Raccourci
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1505	Touche
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1506	Maj requise
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1507	False
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1508	True
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1509	None
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1510	Ctrl requise
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1511	Alt requise
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1512	Traité
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1513	Valeur par défaut
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1514	Valeurs par défaut du raccourci
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1515	Valeur minimale
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1516	Valeur maximale
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1517	Nom de l'option
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1518	Nom de l'option :
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1519	Description de l'option :
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1520	Valeur de l'option :
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1521	Valeur par défaut :
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1522	Accepter
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1523	Annuler
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1524	Bit 0
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1525	Bit 1
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1526	Bit 2
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1527	Bit 3
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1528	Bit 4
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1529	Bit 5
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1530	Bit 6
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1531	Bit 7
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1532	Bit 8
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1533	Bit 9
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1534	Bit 10
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1535	Bit 11
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1536	Bit 12
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1537	Bit 13
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1538	Bit 14
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1539	Bit 15
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1540	Valeur par défaut :
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1541	Entrez une nouvelle valeur décimale
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1542	Entrez une nouvelle valeur entière
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1543	Entrez une nouvelle valeur entière puissance de 2
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1544	Chaîne 1
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1545	Chaîne 2
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1546	Chaîne 3
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1547	Chaîne 4
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1548	Chaîne 5
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1549	Chaîne 6
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1550	Chaîne 7
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1551	Chaîne 8
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1552	Chaîne 9
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1553	Chaîne 10
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1554	Chaîne 11
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1555	Chaîne 12
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1556	Chaîne 13
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1557	Chaîne 14
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1558	Chaîne 15
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1559	Chaîne 16
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1560	Entrez une nouvelle valeur de chaîne
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1561	Double-cliquez pour modifier
+data/applications/optionsfileeditorviewer/languagepacks/français/languagepack.txt	1562	Aide
+data/campaigns/campaignprojects/arctic_convoys/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/battle_of_mediterranean/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/black_may/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/distant_waters/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/happy_times/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/mare_nostrum/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/operation_drumbeat/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/the_black_pit/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/total_germany/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/turning_point/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/campaigns/campaignprojects/western_approaches/fw_coastal defenses.tsr	[text]MissionTitle	CD_Test
+data/singlemissions/0leighlight2/0leighlight2.tsr	[text]MissionTitle	 Test du projecteur Leigh
+data/singlemissions/hsms kronprinz/hsms kronprinz.tsr	[text]MissionBriefing	Site du naufrage du Kronprinz.
+data/singlemissions/hsms kronprinz/hsms kronprinz.tsr	[text]MissionTitle	Épave - SMS Kronprinz

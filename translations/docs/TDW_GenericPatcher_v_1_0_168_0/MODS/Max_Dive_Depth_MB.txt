@@ -1,0 +1,5 @@
+Ce patch exige que vous ajoutiez une nouvelle entrée au fichier \data\Menu\menu.txt :
+
+4724=Max dive depth is %.0f %s, captain!
+
+Cette nouvelle entrée doit être ajoutée au bon endroit dans le fichier (ordre croissant)

@@ -1,0 +1,66 @@
+Ce patch ajoute une nouvelle section aux fichiers .cfg des sous-marins. La nouvelle section est [ElectricEngineProperties]. Au départ, le jeu copie toutes les [EngineProperties] dans [ElectricEngineProperties] si cet en-tête est absent du fichier cfg du sous-marin. Ces nouveaux rapports de moteur sont utilisés chaque fois que la propulsion passe sur les moteurs électriques.
+
+Voici un exemple du fichier NSS_Uboat7C.cfg mis à jour avec la nouvelle section [ElectricEngineProperties] :
+
+
+
+
+
+
+
+[Unit]
+ClassName=SSTypeVIIC
+3DModelFileName=data/Submarine/NSS_Uboat7c/NSS_Uboat7c
+HumanPlayable=YES
+UnitType=200
+MaxSpeed=17.0
+MaxSpeedSubmerged=7.6
+Length=67.4
+Width=5.3
+RenownAwarded=130
+
+[Salvo]
+1=1,3,2,4
+2=1,2,4
+3=1,3,4
+4=1,4
+5=2,3
+6=1,3
+7=2,4
+
+[Properties]
+PeriscopeDepth=12;meters 12.5
+SnorkelDepth=12;meters 12.5
+CrashDepth=71;meters - is actualy 70, and will never reach 71, it will dwingle at ~70.5 - fix for updating interface. [Saitan Catalin]
+MaxDepth=200;meters
+DiveDepth=40;meters
+SurfaceDepth=6;meters
+TorpLaunchMaxDepth=20;meters
+StormConditions=11,0.4;max wind speed [m/s], max rain intensity [0,1]
+
+[EngineProperties]
+AllStop=0.00
+AheadSlow=0.20
+AheadOneThird=0.30
+AheadStandard=0.6
+AheadFull=0.80
+AheadFlank=1.00
+BackSlow=-0.2
+BackStandard=-0.40
+BackFull=-0.53
+BackEmergency=-0.66
+
+[ElectricEngineProperties]
+AllStop=0.00
+AheadSlow=0.15
+AheadOneThird=0.28
+AheadStandard=0.40
+AheadFull=0.47
+AheadFlank=0.92
+BackSlow=-0.13
+BackStandard=-0.20
+BackFull=-0.26
+BackEmergency=-0.33
+
+; ************** THE END *************
+

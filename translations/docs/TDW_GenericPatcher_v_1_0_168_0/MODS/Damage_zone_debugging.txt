@@ -1,0 +1,10 @@
+Comment utiliser ce patch de débogage des zones de dégâts :
+
+Activez le patch
+Lancez SH5
+Choisissez une mission simple
+Attendez que la mission simple démarre
+Au bout d'une minute, quittez vers Windows
+Désactivez le patch
+Allez dans votre dossier \Silent Hunter 5
+Ouvrez le fichier damagezones.txt produit par le jeu pour voir les problèmes
