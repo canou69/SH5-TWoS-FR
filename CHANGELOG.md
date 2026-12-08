@@ -1,5 +1,12 @@
 # Changelog
 
+## Non publié
+
+- README : avertissement sur l'ordre d'activation JSGME des mods FR
+  (`TWoS 2.2.27 FR` avant Real Navigation FR et Encrypted BdU Orders FR)
+  et sur les anciens mods français écrits pour une version antérieure de
+  TWoS. Les mods eux-mêmes sont inchangés.
+
 ## 0.9.0 (2026-12-07) – première version, bêta
 
 - Traduction de TWoS 2.2.27 Full : interface, campagnes, missions, messages radio
