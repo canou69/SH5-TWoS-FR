@@ -40,6 +40,24 @@ Prérequis : Silent Hunter 5 (1.2.0) + **TWoS 2.2.27 Full** (+ Update 2.2.27).
       (si utilisé) ;
    5. `TWoS 2.2.27 FR - Documentation` (facultatif).
 
+**Attention à l'ordre.** JSGME laisse le dernier mod activé écraser les
+précédents. Si `TWoS 2.2.27 FR` est activé **après** les deux autres mods FR,
+il remplace :
+- le `menu.txt` et le `Commands.cfg` de `TWoS  Real Navigation FR` (textes et
+  raccourcis de Real Navigation perdus) ;
+- les ordres du BdU chiffrés de `TWoS  Encrypted BdU Orders FR` (355 fichiers
+  remplacés par les ordres en clair).
+
+Pour corriger, désactivez dans JSGME les mods FR, puis réactivez-les dans
+l'ordre ci-dessus. Si vous utilisez `TWoS  Real Navigation`, activez aussi
+`TWoS  Real Navigation FR` : sans lui, `TWoS 2.2.27 FR` remplace le `menu.txt`
+et le `Commands.cfg` de Real Navigation.
+
+N'activez pas d'ancien mod français écrit pour une version antérieure de TWoS
+(par exemple *Wolfes From The Deep v.1.0.3 FRA*) après ce pack : il remplace
+des centaines de ses fichiers (`menu.txt`, messages radio, campagnes, ordres du
+BdU) par des textes et des données périmés.
+
 Un mod de gameplay qui modifie les mêmes fichiers `.upc`/`.upcge` doit être
 activé **après** `TWoS 2.2.27 FR` ; ses propres textes remplaceront alors la
 traduction de ces fichiers.
