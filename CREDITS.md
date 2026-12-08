@@ -18,8 +18,8 @@
 | Contenu | Ayant droit | Statut |
 |---|---|---|
 | Fichiers TWoS 2.2.27 traduits | vdr1981 / équipe TWoS | accordé (Subsim, décembre 2026) |
-| `TheDarkWraithUserOptions.py` et scripts TDW (notice : pas de modification ni de duplication sans accord écrit) | TheDarkWraith | accordé (Subsim, décembre 2026) |
+| `TheDarkWraithUserOptions.py` et scripts TDW (notice : pas de modification ni de duplication sans accord écrit) | TheDarkWraith | Attente  (Subsim, décembre 2026) A retirer si retour négatif |
 | Traductions reprises | Choum | accordé (Subsim, décembre 2026) |
-| Textures et `Commands.cfg` AZERTY | Ybar | accordé (Mille Sabords, décembre 2026), à créditer |
+| Textures et `Commands.cfg` AZERTY | Ybar Inspiré du clavier FR de Vertigooo | à retirer si retour négatif |
 
-Merci à eux pour leur accord.
+Merci à ceux qui ont répondu.
