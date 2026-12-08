@@ -8,7 +8,8 @@
 - **Traduction française de TWoS 2.2.12** et des mods R.S.D, Equipment upgrade,
   Open Horizons, IRAI… : **Choum**. Environ 11 000 de ses textes sont repris tels
   quels quand l'anglais n'a pas changé.
-- **Clavier AZERTY** : mod `95- Clavier FR-2017-03` (auteur à identifier).
+- **Clavier AZERTY** : mod `95- Clavier FR-2017-03`, par **Ybar** (forum
+  Mille Sabords).
 - **Traduction des textes nouveaux de TWoS 2.2.27**, messages radio,
   documentation, générateur : canou69, avec Claude (Anthropic).
 
@@ -16,9 +17,9 @@
 
 | Contenu | Ayant droit | Statut |
 |---|---|---|
-| Fichiers TWoS 2.2.27 traduits | vdr1981 / équipe TWoS | **à demander** |
-| `TheDarkWraithUserOptions.py` et scripts TDW (notice : pas de modification ni de duplication sans accord écrit) | TheDarkWraith | **à demander** |
-| Traductions reprises | Choum | **à demander** |
-| Textures et `Commands.cfg` AZERTY | auteur de Clavier FR | **à demander** |
+| Fichiers TWoS 2.2.27 traduits | vdr1981 / équipe TWoS | accordé (Subsim, décembre 2026) |
+| `TheDarkWraithUserOptions.py` et scripts TDW (notice : pas de modification ni de duplication sans accord écrit) | TheDarkWraith | accordé (Subsim, décembre 2026) |
+| Traductions reprises | Choum | accordé (Subsim, décembre 2026) |
+| Textures et `Commands.cfg` AZERTY | Ybar | accordé (Mille Sabords, décembre 2026), à créditer |
 
-Les *Releases* publiques ne sont publiées qu'une fois ces accords obtenus.
+Merci à eux pour leur accord.
